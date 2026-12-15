@@ -346,7 +346,7 @@ const urlMappingJasaCoringBetonFromMoneyPageMoneyChild = {
   "https://www.betonjayareadymix.com/2018/11/jasa-coring-beton-tangerang.html": "Jasa Coring Beton Tangerang"
 };
 
-  /* KONTEN GABUNG
+
 const urlMappingHargaJasaCoringBetonFromMoneyPageMoneyChild = {
 
   "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-beton-terdekat.html": "Harga Jasa Coring Beton Terdekat",
@@ -358,7 +358,7 @@ const urlMappingHargaJasaCoringBetonFromMoneyPageMoneyChild = {
   "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-beton-karawang.html": "Harga Jasa Coring Beton Karawang"
   
 };
- */
+
 
   /* konten gabung
 const urlMappingHargaJasaBorBetonFromMoneyPageMoneyChild = {
@@ -572,6 +572,7 @@ function restoreCondition(conditionId) {
         urlMappingJasaCoringBetonFromMoneyPageVariant,
        urlMappingJasaCoringBetonFromVariantSubVariant,
       urlMappingJasaCoringBetonFromMoneyPageMoneyChild,
+      urlMappingHargaJasaCoringBetonFromMoneyPageMoneyChild,
    
         urlMappingJasaBorBetonFromMoneyMaster1MoneyChild,
         urlMappingJasaBorBetonFromMoneyMaster1Variant,
@@ -836,6 +837,20 @@ function initJasaPengeboranPost() {
     if (urlMappingJasaCoringBetonFromMoneyPageMoneyChild[cleanUrlJasaPengeboranPost]) {
         generateBreadcrumbShared(
             urlMappingJasaCoringBetonFromMoneyPageMoneyChild,
+            cleanUrlJasaPengeboranPost,
+            [
+                { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
+                { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
+                { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
+                { name: 'Jasa Coring', url: 'https://www.betonjayareadymix.com/p/jasa-coring.html' },
+                { name: 'Jasa Coring Beton', url: 'https://www.betonjayareadymix.com/p/jasa-coring-beton.html' }
+            ],
+            'JASA_KONSTRUKSI'
+        );
+    }
+    if (urlMappingHargaJasaCoringBetonFromMoneyPageMoneyChild[cleanUrlJasaPengeboranPost]) {
+        generateBreadcrumbShared(
+            urlMappingHargaJasaCoringBetonFromMoneyPageMoneyChild,
             cleanUrlJasaPengeboranPost,
             [
                 { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
