@@ -138,15 +138,13 @@ const urlMappingJasaPasangPagarPanelBetonFromMoneyPageMoneyChild  = {
     "https://www.betonjayareadymix.com/2018/11/harga-jasa-pasang-pagar-panel-beton-subang.html": "Harga Jasa Pasang Pagar Panel Beton Subang"
 	
 };
-/*
+
 const urlMappingHargaJasaPasangPagarPanelBetonFromMoneyPageMoneyChild  = {
   // ============================================================
   // [MONEY_MASTER] - HARGA PASANG PAGAR PANEL BETON
   // 🧠 TYPE: MONEY_MASTER (WAJIB tampil)
   // Breadcrumb: Home > Jasa Pembatas & Pengaman > Jasa Pembuatan Pagar Dinding Pembatas > Harga Pasang Pagar Panel Beton
   // ============================================================
-
-  "https://www.betonjayareadymix.com/2018/11/harga-jasa-pasang-pagar-panel-beton-terdekat.html": "Harga Jasa Pasang Pagar Panel Beton Ierdekat", 
   "https://www.betonjayareadymix.com/2018/11/harga-jasa-pasang-pagar-panel-beton-jakarta.html": "Harga Jasa Pasang Pagar Panel Beton Jakarta",  // TYPE: MONEY_CHILD
   "https://www.betonjayareadymix.com/2018/11/harga-jasa-pasang-pagar-panel-beton-bogor.html": "Harga Jasa Pasang Pagar Panel Beton Bogor",  // TYPE: MONEY_CHILD
   "https://www.betonjayareadymix.com/2018/11/harga-jasa-pasang-pagar-panel-beton-depok.html": "Harga Jasa Pasang Pagar Panel Beton Depok",  // TYPE: MONEY_CHILD
@@ -165,8 +163,6 @@ const urlMappingHargaJasaPasangPagarPanelBetonFromMoneyPageMoneyChild  = {
   "https://www.betonjayareadymix.com/2018/11/harga-jasa-pasang-pagar-panel-beton-purwakarta.html": "Harga Jasa Pasang Pagar Panel Beton Purwakarta",  // TYPE: MONEY_CHILD
 	
 };
-*/
-
 
 const urlMappingJasaPasangPagarPanelBetonFromMoneyPageVariant  = {
   "https://www.betonjayareadymix.com/2018/11/spesifikasi-jasa-pasang-pagar-panel.html": "Spesifikasi Jasa Pasang Pagar Panel Beton",
@@ -438,6 +434,8 @@ function restoreCondition(conditionId) {
 		urlMappingJasaPasangPagarBRCFromVariantSubVariant,
 		urlMappingJasaPasangDindingPembatasFromVariantSubVariant,
         urlMappingJasaPasangPagarPanelBetonFromMoneyPageMoneyChild,
+		urlMappingHargaJasaPasangPagarPanelBetonFromMoneyPageMoneyChild,
+		
         urlMappingJasaPasangPagarPanelBetonFromMoneyPageVariant,
         urlMappingHargaJasaPasangPagarBRCFromMoneyPage1MoneyChild,
         urlMappingJasaPasangPagarBRCFromMoneyMasterVariant,
@@ -597,6 +595,20 @@ if (urlMappingJasaPasangPagarFromMoneyPageToVariant[cleanUrlJasaPembatasKonsPost
   if (urlMappingJasaPasangPagarPanelBetonFromMoneyPageMoneyChild[cleanUrlJasaPembatasKonsPost]) {
     generateBreadcrumbShared(
         urlMappingJasaPasangPagarPanelBetonFromMoneyPageMoneyChild,
+        cleanUrlJasaPembatasKonsPost,
+        [
+            { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
+            { name: 'Daftar Jasa Pasang', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pasang.html'},
+            { name: 'Perbandingan Jasa Pasang', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pasang.html'},
+            { name: 'Jasa Pasang', url: 'https://www.betonjayareadymix.com/p/jasa-pasang.html' },
+            { name: 'Jasa Pasang Pagar Panel Beton', url: 'https://www.betonjayareadymix.com/p/jasa-pasang-pagar-panel-beton.html' }
+        ],
+        'JASA_KONSTRUKSI'
+    );
+   }
+  if (urlMappingHargaJasaPasangPagarPanelBetonFromMoneyPageMoneyChild[cleanUrlJasaPembatasKonsPost]) {
+    generateBreadcrumbShared(
+        urlMappingHargaJasaPasangPagarPanelBetonFromMoneyPageMoneyChild,
         cleanUrlJasaPembatasKonsPost,
         [
             { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
