@@ -54,33 +54,37 @@ const urlMappingJasaPondasiTapakFromMoneyPageVariant = {
 // ➔ CHILD: Money-Page (9 URL Optimal, Bebas Kanibalisasi)
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingJasaTiangPancangFromMoneyMasterMoneyPage = {
-  // 🗑️ URL YANG DIHAPUS DARI MAPPING (Lakukan 301 Redirect ke URL di atas):
-// - https://www.betonjayareadymix.com/p/jasa-pemasangan-tiang-pancang.html 
-//   ➔ Redirect ke: /p/jasa-pondasi-tiang-pancang.html
-// - https://www.betonjayareadymix.com/p/jasa-pemasangan-mini-pile.html 
-//   ➔ Redirect ke: /p/jasa-pancang-mini-pile.html
- "https://www.betonjayareadymix.com/p/jasa-pancang.html": "Jasa Pancang",
-  // 1. Umbrella / Head Term Utama (Paling Umum Dicari)
+  "https://www.betonjayareadymix.com/p/jasa-pancang.html": "Jasa Pancang",
+ "https://www.betonjayareadymix.com/p/jasa-pancang-spun-pile.html": "Jasa Pancang Spun Pile",
+  "https://www.betonjayareadymix.com/p/jasa-pancang-mini-pile.html": "Jasa Pancang Mini Pile",
+ "https://www.betonjayareadymix.com/p/jasa-jacking-pile.html": "Jasa Jacking Pile"
+	
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: jasa-pancang (Money-Page / Service Hub Umum)
+// ➔ CHILD: Variant (Hanya yang TIDAK punya anak sendiri)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingJasaPancangFromMoneyPageToVariant = {
+  
+  // ─── HEAD TERM ALTERNATIF (Long-tail / Sinonim) ───
   "https://www.betonjayareadymix.com/p/jasa-pondasi-tiang-pancang.html": "Jasa Pondasi Tiang Pancang",
   
-  // 2. Commercial Intent (Budget-Focused)
+  // ─── MODIFIER KOMERSIAL ───
   "https://www.betonjayareadymix.com/p/jasa-pondasi-tiang-pancang-murah.html": "Jasa Pondasi Tiang Pancang Murah",
   
-  // 3. Berdasarkan Material Utama
+  // ─── BERDASARKAN MATERIAL ───
   "https://www.betonjayareadymix.com/p/jasa-pemancangan-tiang-pancang-baja.html": "Jasa Pemancangan Tiang Pancang Baja",
   "https://www.betonjayareadymix.com/p/jasa-pemancangan-tiang-pancang-beton.html": "Jasa Pemancangan Tiang Pancang Beton",
   
-  // 4. Berdasarkan Metode & Tipe Tiang Spesifik
-  "https://www.betonjayareadymix.com/p/jasa-pancang-spun-pile.html": "Jasa Pancang Spun Pile",
-  "https://www.betonjayareadymix.com/p/jasa-pancang-mini-pile.html": "Jasa Pancang Mini Pile",
-  "https://www.betonjayareadymix.com/p/jasa-pancang-drop-hammer.html": "Jasa Pancang Drop Hammer",
+  // ─── BERDASARKAN METODE KHUSUS (Tanpa anak lokasi/spesifik) ───
+  "https://www.betonjayareadymix.com/p/jasa-pancang-hidrolik.html": "Jasa Pancang Hidrolik",
+  "https://www.betonjayareadymix.com/p/jasa-pancang-drop-hammer.html": "Jasa Pancang Drop Hammer"
   
-  // 5. Berdasarkan Metode Khusus (Static Piling)
-  "https://www.betonjayareadymix.com/p/jasa-jacking-pile.html": "Jasa Jacking Pile",
-  "https://www.betonjayareadymix.com/p/jasa-pancang-hidrolik.html": "Jasa Pancang Hidrolik"
-	
+  // ❌ DIHAPUS DARI SINI:
+  // - jasa-pancang-spun-pile (Ini Money Page, punya const sendiri)
+  // - jasa-pancang-mini-pile (Ini Money Page, punya const sendiri)
+  // - jasa-jacking-pile (Ini Money Page, sejajar dengan jasa-pancang)
 };
-
 
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: jasa-sheet-pile (Money-Master) 
@@ -250,6 +254,8 @@ const urlMappingPondasiVariantFromMoneyPageVariant = {
         urlMappingJasaPondasiFromMoneyMasterMoneyPage,
         urlMappingJasaCakarAyamFromMoneyMasterMoneyPage,
         urlMappingJasaTiangPancangFromMoneyMasterMoneyPage,
+		urlMappingJasaPancangFromMoneyPageToVariant,
+		
 		urlMappingJasaSheetPileFromMoneyMasterToMoneyPage,
         urlMappingJasaPondasiSumuranFromMoneyPageVariant,
 		urlMappingJasaPondasiTapakFromMoneyPageVariant,
@@ -460,6 +466,22 @@ function initJasaPondasiPerkuatanTanah() {
             'JASA_KONSTRUKSI'
         );
     }
+	if (urlMappingJasaPancangFromMoneyPageToVariant[cleanUrlJasaPondasiPerkuatanTanahKons]) {
+        generateBreadcrumbShared(
+            urlMappingJasaPancangFromMoneyPageToVariant,
+            cleanUrlJasaPondasiPerkuatanTanahKons,
+            [
+                { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
+                { name: 'Daftar Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pondasi.html' },
+                { name: 'Perbandingan Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pondasi.html' },
+               // { name: 'Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/jasa-pondasi.html' },
+                { name: 'Jasa Tiang Pancang', url: 'https://www.betonjayareadymix.com/p/jasa-tiang-pancang.html' },
+                { name: 'Jasa Pancang', url: 'https://www.betonjayareadymix.com/p/jasa-pancang.html' }
+            ],
+            'JASA_KONSTRUKSI'
+        );
+    }
+	
     if (urlMappingJasaSheetPileFromMoneyMasterToMoneyPage[cleanUrlJasaPondasiPerkuatanTanahKons]) {
         generateBreadcrumbShared(
             urlMappingJasaSheetPileFromMoneyMasterToMoneyPage,
