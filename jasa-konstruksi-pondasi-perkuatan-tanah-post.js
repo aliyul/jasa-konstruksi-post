@@ -343,7 +343,7 @@ const urlMappingJasaSheetPileFromMoneyMasterToChild = {
   "https://www.betonjayareadymix.com/2019/08/jasa-sheet-pile-surabaya.html": "Jasa Sheet Pile Surabaya"
 };
 
-const urlMappingJasaPancangFromVariantToMoneyChild = {
+const urlMappingJasaPondasiTiangPancangFromVariantToMoneyChild = {
   // ✅ FIX: Hapus "Harga" dari label (URL-nya "jasa-...", bukan "harga-...")
   "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tiang-pancang-terdekat.html": "Jasa Pondasi Tiang Pancang Terdekat",
   "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tiang-pancang-karawang.html": "Jasa Pondasi Tiang Pancang Karawang",
@@ -434,7 +434,7 @@ const urlMappingJasaPondasiSumuranFromMoneyMaster1MoneyChild = {
         urlMappingHargaJasaPemasanganSheetPileFromMoneyPageToVariant,
         urlMappingJasaSheetPileFromMoneyMasterToChild,
       
-        urlMappingJasaPancangFromVariantToMoneyChild,
+        urlMappingJasaPondasiTiangPancangFromVariantToMoneyChild,
         urlMappingJasaPondasiSumuranFromMoneyMaster1MoneyChild
     ];
     
@@ -840,9 +840,9 @@ function initJasaPondasiPerkuatanTanah() {
         );
     }
      
-    if (urlMappingJasaPancangFromVariantToMoneyChild[cleanUrlJasaPondasiPerkuatanTanahKonsPost]) {
+    if (urlMappingJasaPondasiTiangPancangFromVariantToMoneyChild[cleanUrlJasaPondasiPerkuatanTanahKonsPost]) {
         generateBreadcrumbShared(
-            urlMappingJasaPancangFromVariantToMoneyChild,
+            urlMappingJasaPondasiTiangPancangFromVariantToMoneyChild,
             cleanUrlJasaPondasiPerkuatanTanahKonsPost,
             [
                 { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
