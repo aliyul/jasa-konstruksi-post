@@ -59,7 +59,7 @@ const urlMappingJasaTiangPancangFromMoneyMasterMoneyPage = {
 //   ➔ Redirect ke: /p/jasa-pondasi-tiang-pancang.html
 // - https://www.betonjayareadymix.com/p/jasa-pemasangan-mini-pile.html 
 //   ➔ Redirect ke: /p/jasa-pancang-mini-pile.html
-
+ "https://www.betonjayareadymix.com/p/jasa-pancang.html": "Jasa Pancang",
   // 1. Umbrella / Head Term Utama (Paling Umum Dicari)
   "https://www.betonjayareadymix.com/p/jasa-pondasi-tiang-pancang.html": "Jasa Pondasi Tiang Pancang",
   
