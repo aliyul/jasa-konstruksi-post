@@ -184,7 +184,18 @@ const urlMappingJasaPancangMiniPileFromMoneyPageToVariant = {
   // 💰 Variant Harga
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-pemancangan-mini-pile-per-titik.html": "Harga Jasa Pemancangan Mini Pile per Titik"
 };
-
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: jasa-pancang-mini-pile (Money-Page / Service Hub)
+// ➔ CHILD: Money-Child (Lokasi - Intent Jasa Spesifik Lokal)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingJasaPancangMiniPileFromMoneyPageToMoneyChild = {
+  "https://www.betonjayareadymix.com/2019/08/jasa-pancang-mini-pile-jakarta.html": "Jasa Pancang Mini Pile Jakarta",
+  "https://www.betonjayareadymix.com/2019/08/jasa-pancang-mini-pile-bogor.html": "Jasa Pancang Mini Pile Bogor",
+  "https://www.betonjayareadymix.com/2019/08/jasa-pancang-mini-pile-depok.html": "Jasa Pancang Mini Pile Depok",
+  "https://www.betonjayareadymix.com/2019/08/jasa-pancang-mini-pile-tangerang.html": "Jasa Pancang Mini Pile Tangerang",
+  "https://www.betonjayareadymix.com/2019/08/jasa-pancang-mini-pile-bekasi.html": "Jasa Pancang Mini Pile Bekasi",
+  "https://www.betonjayareadymix.com/2019/08/jasa-pancang-mini-pile-karawang.html": "Jasa Pancang Mini Pile Karawang"
+};
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: jasa-pancang (Money-Page / Service Hub)
 // ➔ CHILD: Money-Child (Lokasi - Intent Jasa Lokal)
@@ -417,6 +428,7 @@ const urlMappingJasaPondasiSumuranFromMoneyMaster1MoneyChild = {
 
         urlMappingJasaPancangSpunPileFromMoneyPageToVariant,
         urlMappingJasaPancangMiniPileFromMoneyPageToVariant,
+        urlMappingJasaPancangMiniPileFromMoneyPageToMoneyChild,
 
         urlMappingJasaPancangFromMoneyPageToMoneyChild,
       
@@ -651,6 +663,21 @@ function initJasaPondasiPerkuatanTanah() {
             'JASA_KONSTRUKSI'
         );
     }
+    if (urlMappingJasaPancangMiniPileFromMoneyPageToMoneyChild[cleanUrlJasaPondasiPerkuatanTanahKonsPost]) {
+        generateBreadcrumbShared(
+            urlMappingJasaPancangMiniPileFromMoneyPageToMoneyChild,
+            cleanUrlJasaPondasiPerkuatanTanahKonsPost,
+            [
+                { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
+                { name: 'Daftar Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pondasi.html' },
+                { name: 'Perbandingan Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pondasi.html' },
+                { name: 'Jasa Tiang Pancang', url: 'https://www.betonjayareadymix.com/p/jasa-tiang-pancang.html' },
+                { name: 'Jasa Pancang Mini Pile', url: 'https://www.betonjayareadymix.com/p/jasa-pancang-mini-pile.html' }
+            ],
+            'JASA_KONSTRUKSI'
+        );
+    }
+  
     if (urlMappingJasaPancangFromMoneyPageToMoneyChild[cleanUrlJasaPondasiPerkuatanTanahKonsPost]) {
         generateBreadcrumbShared(
             urlMappingJasaPancangFromMoneyPageToMoneyChild,
