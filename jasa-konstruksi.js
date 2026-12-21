@@ -470,16 +470,15 @@ const urlMappingJasaPengeboranBridgeFromSub2Sub1 = {
   "https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html": "Perbandingan Jasa Pengeboran"  // TYPE: SUB1
 };
 const urlMappingJasaPengeboranFromSub1MoneyMaster = {
+	
  // "https://www.betonjayareadymix.com/p/jasa-pengeboran.html": "Jasa Pengeboran",
 
   "https://www.betonjayareadymix.com/p/jasa-bore-pile.html": "Jasa Bore Pile",
    "https://www.betonjayareadymix.com/p/jasa-strauss-pile.html": "Jasa Strauss Pile",
-     "https://www.betonjayareadymix.com/p/jasa-borongan-strauss-pile.html": "Jasa Borongan Strauss Pile",  
-  "https://www.betonjayareadymix.com/p/jasa-borongan-bore-pile.html": "Jasa Borongan Bore Pile", 
-  "https://www.betonjayareadymix.com/p/jasa-bore-pile-murah.html": "Jasa Bore Pile Murah",  
+  //   "https://www.betonjayareadymix.com/p/jasa-borongan-strauss-pile.html": "Jasa Borongan Strauss Pile",  
+//  "https://www.betonjayareadymix.com/p/jasa-borongan-bore-pile.html": "Jasa Borongan Bore Pile", 
+//  "https://www.betonjayareadymix.com/p/jasa-bore-pile-murah.html": "Jasa Bore Pile Murah",  
 
-  //KONTEN GABUNG
-   "https://www.betonjayareadymix.com/p/tukang-sumur-bor.html": "Tukang Sumur Bor",
     "https://www.betonjayareadymix.com/p/jasa-bor.html": "Jasa Bor",
   "https://www.betonjayareadymix.com/p/jasa-coring.html": "Jasa Coring"
 
@@ -488,7 +487,187 @@ const urlMappingJasaPengeboranFromSub1MoneyMaster = {
  // VARIANT JASA CORING "https://www.betonjayareadymix.com/p/core-drill-proyek-konstruksi.html": "Core Drill Proyek Konstruksi", 
 
 };
+const urlMappingBorePileMMToMP = {
+  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile.html": "Harga Jasa Bore Pile" // MP
+};
+
+// 📂 PARENT: jasa-bore-pile (Money Master - INFORMASI)
+// ➔ CHILD: Variant (Metode, Aplikasi, Modifier)
+const urlMappingBorePileMMToVariant = {
+ // "https://www.betonjayareadymix.com/p/jasa-bore-pile.html": "Jasa Bore Pile", // MM
+  
+  // Metode & Tipe
+  "https://www.betonjayareadymix.com/p/jasa-bore-pile-mini.html": "Jasa Bore Pile Mini",
+  "https://www.betonjayareadymix.com/p/jasa-bore-pile-hidrolik.html": "Jasa Bore Pile Hidrolik",
+  "https://www.betonjayareadymix.com/p/jasa-bore-pile-manual.html": "Jasa Bore Pile Manual",
+  
+  // Aplikasi & Segmen
+  "https://www.betonjayareadymix.com/p/jasa-bore-pile-rumah.html": "Jasa Bore Pile Rumah",
+  "https://www.betonjayareadymix.com/p/jasa-bore-pile-gedung.html": "Jasa Bore Pile Gedung",
+  "https://www.betonjayareadymix.com/p/jasa-bore-pile-industri.html": "Jasa Bore Pile Industri",
+  
+  // Modifier & Spesifikasi Populer
+  "https://www.betonjayareadymix.com/p/jasa-bore-pile-murah.html": "Jasa Bore Pile Murah",
+  "https://www.betonjayareadymix.com/p/jasa-borongan-bore-pile.html": "Jasa Borongan Bore Pile",
+  "https://www.betonjayareadymix.com/p/jasa-bore-pile-30cm.html": "Jasa Bore Pile 30cm",
+  "https://www.betonjayareadymix.com/p/jasa-bore-pile-50cm.html": "Jasa Bore Pile 50cm",
+  "https://www.betonjayareadymix.com/p/jasa-bore-pile-per-meter.html": "Jasa Bore Pile Per Meter"
+};
+
+// 📂 PARENT: harga-jasa-bore-pile (Money Page - HARGA)
+// ➔ CHILD: Variant (Harga per Ukuran, Metode, Aplikasi)
+const urlMappingHargaJasaBorePileMPToVariant = {  
+  // Harga per Ukuran
+  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-30cm.html": "Harga Jasa Bore Pile 30cm",
+  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-50cm.html": "Harga Jasa Bore Pile 50cm",
+  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-per-meter.html": "Harga Jasa Bore Pile Per Meter",
+  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-per-titik.html": "Harga Jasa Bore Pile Per Titik",
+  
+  // Harga per Metode
+  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-hidrolik.html": "Harga Jasa Bore Pile Hidrolik",
+  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-manual.html": "Harga Jasa Bore Pile Manual",
+  
+  // Harga per Aplikasi
+  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-rumah.html": "Harga Jasa Bore Pile Rumah",
+  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-gedung.html": "Harga Jasa Bore Pile Gedung",
+  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-industri.html": "Harga Jasa Bore Pile Industri",
+  
+  // Harga Modifier
+  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-murah.html": "Harga Jasa Bore Pile Murah",
+  "https://www.betonjayareadymix.com/p/harga-jasa-borongan-bore-pile.html": "Harga Jasa Borongan Bore Pile"
+};
+
+
+// ═════════════════════════════════════════════════════════════════════
+// CLUSTER 2: JASA STRAUSS PILE (PONDASI DANGKAL)
+// ═════════════════════════════════════════════════════════════════════
+
+const urlMappingJasaStraussPileMMToVariant = {
+ // "https://www.betonjayareadymix.com/p/jasa-strauss-pile.html": "Jasa Strauss Pile", // MM
+  
+  "https://www.betonjayareadymix.com/p/jasa-strauss-pile-manual.html": "Jasa Strauss Pile Manual",
+  "https://www.betonjayareadymix.com/p/jasa-strauss-pile-hidrolik.html": "Jasa Strauss Pile Hidrolik",
+  "https://www.betonjayareadymix.com/p/jasa-strauss-pile-rumahan.html": "Jasa Strauss Pile Rumahan",
+  "https://www.betonjayareadymix.com/p/jasa-strauss-pile-komersial.html": "Jasa Strauss Pile Komersial",
+  "https://www.betonjayareadymix.com/p/jasa-strauss-pile-industri.html": "Jasa Strauss Pile Industri",
+  "https://www.betonjayareadymix.com/p/jasa-strauss-pile-30cm.html": "Jasa Strauss Pile 30cm",
+  "https://www.betonjayareadymix.com/p/jasa-strauss-pile-40cm.html": "Jasa Strauss Pile 40cm",
+  "https://www.betonjayareadymix.com/p/jasa-borongan-strauss-pile.html": "Jasa Borongan Strauss Pile"
+};
+const urlMappingJasaStraussPileMMToMP = {
+ "https://www.betonjayareadymix.com/p/harga-jasa-strauss-pile.html": "Harga Jasa Strauss Pile"
+};
+
+const urlMappingHargaJasaStraussPileMPToVariant = {
+ // "https://www.betonjayareadymix.com/p/harga-jasa-strauss-pile.html": "Harga Jasa Strauss Pile", // MP
+  
+  "https://www.betonjayareadymix.com/p/harga-jasa-strauss-pile-manual.html": "Harga Jasa Strauss Pile Manual",
+  "https://www.betonjayareadymix.com/p/harga-jasa-strauss-pile-hidrolik.html": "Harga Jasa Strauss Pile Hidrolik",
+  "https://www.betonjayareadymix.com/p/harga-jasa-strauss-pile-rumahan.html": "Harga Jasa Strauss Pile Rumahan",
+  "https://www.betonjayareadymix.com/p/harga-jasa-strauss-pile-komersial.html": "Harga Jasa Strauss Pile Komersial",
+  "https://www.betonjayareadymix.com/p/harga-jasa-strauss-pile-industri.html": "Harga Jasa Strauss Pile Industri",
+  "https://www.betonjayareadymix.com/p/harga-jasa-strauss-pile-30cm.html": "Harga Jasa Strauss Pile 30cm",
+  "https://www.betonjayareadymix.com/p/harga-jasa-strauss-pile-40cm.html": "Harga Jasa Strauss Pile 40cm",
+  "https://www.betonjayareadymix.com/p/harga-jasa-borongan-strauss-pile.html": "Harga Jasa Borongan Strauss Pile"
+};
+
+// ═════════════════════════════════════════════════════════════════════
+// CLUSTER 4: JASA CORING (BETON)
+// ═════════════════════════════════════════════════════════════════════
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: jasa-coring (Money-Master)
+// ➔ CHILD: Money Page (Informasi & Harga)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingJasaCoringMMToMP = {
+  // 1. Halaman Informasi & Edukasi (Trust Building)
+  "https://www.betonjayareadymix.com/p/jasa-coring-beton.html": "Jasa Coring Beton",
+  
+  // 2. Halaman Transaksi & Pricing Hub (Konversi)
+  "https://www.betonjayareadymix.com/p/harga-jasa-coring-beton.html": "Harga Jasa Coring Beton"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: jasa-coring (Money-Master)
+// ➔ CHILD: Variant (Aplikasi Struktur, Metode, Satuan)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingJasaCoringMMToVariant = {
+  
+  // ─── APLIKASI STRUKTUR BANGUNAN ───
+  "https://www.betonjayareadymix.com/p/jasa-coring-dinding.html": "Jasa Coring Dinding",
+  "https://www.betonjayareadymix.com/p/jasa-coring-lantai.html": "Jasa Coring Lantai",
+  "https://www.betonjayareadymix.com/p/jasa-coring-plat.html": "Jasa Coring Plat",
+  "https://www.betonjayareadymix.com/p/jasa-coring-kolom.html": "Jasa Coring Kolom",
+  "https://www.betonjayareadymix.com/p/jasa-coring-pondasi.html": "Jasa Coring Pondasi",
+  "https://www.betonjayareadymix.com/p/jasa-coring-balok.html": "Jasa Coring Balok",
+  "https://www.betonjayareadymix.com/p/jasa-coring-sloof.html": "Jasa Coring Sloof",
+  "https://www.betonjayareadymix.com/p/jasa-coring-tembok.html": "Jasa Coring Tembok",
+  "https://www.betonjayareadymix.com/p/jasa-coring-atap.html": "Jasa Coring Atap",
+  "https://www.betonjayareadymix.com/p/jasa-coring-plafon.html": "Jasa Coring Plafon",
+  "https://www.betonjayareadymix.com/p/jasa-coring-tangga.html": "Jasa Coring Tangga",
+  
+  // ─── APLIKASI INFRASTRUKTUR ───
+  "https://www.betonjayareadymix.com/p/jasa-coring-jalan.html": "Jasa Coring Jalan",
+  "https://www.betonjayareadymix.com/p/jasa-coring-aspal.html": "Jasa Coring Aspal",
+  "https://www.betonjayareadymix.com/p/pengeboran-beton-instalasi-pipa.html": "Pengeboran Beton Instalasi Pipa",
+  
+  // ─── METODE & SPESIFIKASI ───
+  "https://www.betonjayareadymix.com/p/jasa-coring-manual.html": "Jasa Coring Manual",
+  "https://www.betonjayareadymix.com/p/jasa-coring-hidrolik.html": "Jasa Coring Hidrolik",
+  "https://www.betonjayareadymix.com/p/jasa-coring-per-titik.html": "Jasa Coring Per Titik",
+  "https://www.betonjayareadymix.com/p/jasa-coring-per-meter.html": "Jasa Coring Per Meter",
+  "https://www.betonjayareadymix.com/p/spesifikasi-jasa-coring-beton.html": "Spesifikasi Jasa Coring Beton",
+  "https://www.betonjayareadymix.com/p/ukuran-jasa-coring-beton.html": "Ukuran Jasa Coring Beton",
+
+  // ─── Variant: Material Bangunan (Struktural) ───
+  "https://www.betonjayareadymix.com/p/jasa-bor-dinding.html": "Jasa Bor Dinding",
+  "https://www.betonjayareadymix.com/p/jasa-bor-lantai.html": "Jasa Bor Lantai",
+  "https://www.betonjayareadymix.com/p/jasa-bor-atap.html": "Jasa Bor Atap",
+  
+  // ─── Variant: Material Finishing/Keras (Core Drilling Spesifik) ───
+  "https://www.betonjayareadymix.com/p/jasa-bor-keramik.html": "Jasa Bor Keramik",
+  "https://www.betonjayareadymix.com/p/jasa-bor-granit.html": "Jasa Bor Granit",
+  "https://www.betonjayareadymix.com/p/jasa-bor-marmer.html": "Jasa Bor Marmer",
+  
+  // ─── Variant: Material Eksterior/Infrastruktur ───
+  "https://www.betonjayareadymix.com/p/jasa-bor-aspal.html": "Jasa Bor Aspal"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: jasa-bor (Money-Master)
+// ➔ CHILD: Money Page (Spesifikasi Layanan)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingJasaBorMMToMP = {
+  "https://www.betonjayareadymix.com/p/jasa-bor-beton.html": "Jasa Bor Beton",
+	//fokus informasi
+  "https://www.betonjayareadymix.com/p/jasa-bor-sumur.html": "Jasa Bor Sumur",
+  //fokus harga
+  "https://www.betonjayareadymix.com/p/harga-jasa-bor-sumur.html": "Harga Jasa Bor Sumur",
+  "https://www.betonjayareadymix.com/p/jasa-bor-tanah.html": "Jasa Bor Tanah"
+};
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: jasa-bor-beton (Money-Master)
+// ➔ CHILD: Variant (Spesifikasi Material)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingJasaBorBetonMPToVariant = {
+//  "https://www.betonjayareadymix.com/p/jasa-bor-beton.html": "Jasa Bor Beton",
+  "https://www.betonjayareadymix.com/p/spesifikasi-jasa-bor-beton.html": "Spesifikasi Jasa Bor Beton",
+  "https://www.betonjayareadymix.com/p/ukuran-jasa-bor-beton.html": "Ukuran Jasa Bor Beton",
+  "https://www.betonjayareadymix.com/p/jasa-bor-beton-bertulang.html": "Jasa Bor Beton Bertulang",
+   "https://www.betonjayareadymix.com/p/jasa-bor-beton-dinding.html": "Jasa Bor Beton Dinding",
+  "https://www.betonjayareadymix.com/p/jasa-bor-beton-lantai.html": "Jasa Bor Beton Lantai",
+  "https://www.betonjayareadymix.com/p/jasa-bor-beton-100mm.html": "Jasa Bor Beton 100mm"
+};
+
+// ═════════════════════════════════════════════════════════════════════
+// 📂 PARENT: jasa-bor-horizontal (Money-Master)
+// ➔ CHILD: Variant (Metode)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingJasaBorHorizontalMPToVariant = {
+//  "https://www.betonjayareadymix.com/p/jasa-bor-horizontal.html": "Jasa Bor Horizontal",
+  // Tambahkan variant lain jika ada, misal:
+  // "https://www.betonjayareadymix.com/p/jasa-bor-horizontal-mesin.html": "Jasa Bor Horizontal Mesin"
+};
+
 const urlMappingHargaJasaPengeboranFromSub1MoneyMaster = {
+/*
 //gabung ga perlu  "https://www.betonjayareadymix.com/p/harga-jasa-bor.html": "Harga Jasa Bor",
 
   "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile.html": "Harga Jasa Bore Pile", 
@@ -500,7 +679,7 @@ const urlMappingHargaJasaPengeboranFromSub1MoneyMaster = {
   "https://www.betonjayareadymix.com/p/harga-jasa-borongan-strauss-pile.html": "Harga Jasa Borongan Strauss Pile",  
   "https://www.betonjayareadymix.com/p/harga-jasa-borongan-bore-pile.html": "Harga Jasa Borongan Bore Pile"
 //  "https://www.betonjayareadymix.com/p/harga-jasa-pengeboran-bore-pile.html": "Harga Jasa Pengeboran Bore Pile"
- 
+ */
 };
 // ============================================================
 // 📁 JASA PENGEBORAN - SUB2 (LEVEL 2) & MONEY_PAGE (LEVEL 4)
@@ -509,6 +688,7 @@ const urlMappingHargaJasaPengeboranFromSub1MoneyMaster = {
 
 
 const urlMappingJasaBorFromMoneyMasterMoneyPage= {
+/*
 //bor sumur fokus informasi
   "https://www.betonjayareadymix.com/p/faktor-penentu-biaya-jasa-bor-sumur.html": "Faktor Penentu Biaya Jasa Bor Sumur",
   "https://www.betonjayareadymix.com/p/spesifikasi-jasa-sumur-bor.html": "Spesifikasi Jasa Sumur Bor",
@@ -560,14 +740,12 @@ const urlMappingJasaBorFromMoneyMasterMoneyPage= {
 	"https://www.betonjayareadymix.com/p/jasa-bor-marmer.html": "Jasa Bor Marmer",
 	//duplikat dengan bor kering "https://www.betonjayareadymix.com/p/jasa-bor-basah.html": "Jasa Bor Basah",
 	"https://www.betonjayareadymix.com/p/jasa-bor-kering.html": "Jasa Bor Kering"
-
-	
+*/
 };
 const urlMappingHargaJasaBorFromMoneyMasterMoneyPage = {
 //fokus harga tapi udah gabung jadi ga usah
 /*
 "https://www.betonjayareadymix.com/p/harga-jasa-bor-sumur-murah.html": "Harga Jasa Bor Sumur Murah", 
-"https://www.betonjayareadymix.com/p/harga-jasa-bor-sumur.html": "Harga Jasa Bor Sumur"
  */
  /* ga perlu karna udah gabung konten harga informasi comercial 
  "https://www.betonjayareadymix.com/p/harga-jasa-bor-horizontal.html": "Harga Jasa Bor Horizontal",
@@ -602,6 +780,7 @@ const urlMappingHargaJasaBorFromMoneyMasterMoneyPage = {
 };
 
 const urlMappingJasaBorePileFromMoneyMasterMoneyPage= { 
+/*
 "https://www.betonjayareadymix.com/p/jasa-bore-pile-beton.html": "Jasa Bore Pile Beton",
 "https://www.betonjayareadymix.com/p/jasa-bore-pile-mini.html": "Jasa Bore Pile Mini",
 "https://www.betonjayareadymix.com/p/metode-jasa-bore-pile.html": "Metode Jasa Bore Pile",
@@ -641,9 +820,11 @@ const urlMappingJasaBorePileFromMoneyMasterMoneyPage= {
  "https://www.betonjayareadymix.com/p/jasa-bore-pile-gedung.html": "Jasa Bore Pile Gedung",
  "https://www.betonjayareadymix.com/p/jasa-bore-pile-rumah.html": "Jasa Bore Pile Rumah",
  "https://www.betonjayareadymix.com/p/jasa-bore-pile-jalan.html": "Jasa Bore Pile Jalan"
-	
+ */
 };
+
 const urlMappingHargaJasaBorePileFromMoneyMasterMoneyPage= { 
+/* ini semua sudah kami draft atau ga di publish
  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-beton.html": "Harga Jasa Bore Pile Beton", 
     "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-mini.html": "Harga Jasa Bore Pile Mini",
 
@@ -679,9 +860,11 @@ const urlMappingHargaJasaBorePileFromMoneyMasterMoneyPage= {
  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-gedung.html": "Harga Jasa Bore Pile Gedung",
  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-rumah.html": "Harga Jasa Bore Pile Rumah",
  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-jalan.html": "Harga Jasa Bore Pile Jalan"
+ */
 };
 
 const urlMappingJasaBorePileMurahFromMoneyMasterMoneyPage= { 
+ /*ini semua belum kami draft
  "https://www.betonjayareadymix.com/p/jasa-bore-pile-murah-manual.html": "Jasa Bore Pile Murah Manual",
  "https://www.betonjayareadymix.com/p/jasa-bore-pile-murah-hidrolik.html": "Jasa Bore Pile Murah Hidrolik",
  "https://www.betonjayareadymix.com/p/jasa-bore-pile-murah-30cm.html": "Jasa Bore Pile Murah 30cm",
@@ -702,9 +885,10 @@ const urlMappingJasaBorePileMurahFromMoneyMasterMoneyPage= {
  "https://www.betonjayareadymix.com/p/jasa-bore-pile-murah-komersial.html": "Jasa Bore Pile Murah Komersial",
  "https://www.betonjayareadymix.com/p/jasa-bore-pile-murah-industri.html": "Jasa Bore Pile Murah Industri",
  "https://www.betonjayareadymix.com/p/jasa-bore-pile-murah-termurah.html": "Jasa Bore Pile Murah Termurah"
-	
+*/
 };
 const urlMappingHargaJasaBorePileMurahFromMoneyMasterMoneyPage= { 
+/* ini semua belum kami draft
  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-murah-manual.html": "Harga Jasa Bore Pile Murah Manual",
  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-murah-hidrolik.html": "Harga Jasa Bore Pile Murah Hidrolik",
  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-murah-30cm.html": "Harga Jasa Bore Pile Murah 30cm",
@@ -725,10 +909,12 @@ const urlMappingHargaJasaBorePileMurahFromMoneyMasterMoneyPage= {
  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-murah-komersial.html": "Harga Jasa Bore Pile Murah Komersial",
  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-murah-industri.html": "Harga Jasa Bore Pile Murah Industri",
  "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-murah-termurah.html": "Harga Jasa Bore Pile Murah Termurah"
-	
+*/
+
 };
 
 const urlMappingJasaBoronganBorePileFromMoneyMasterMoneyPage= { 
+/* ini semua belum kami draft
  "https://www.betonjayareadymix.com/p/jasa-borongan-bore-pile-promo.html": "Jasa Borongan Bore Pile Promo",
  "https://www.betonjayareadymix.com/p/jasa-borongan-bore-pile-ruko.html": "Jasa Borongan Bore Pile Ruko",
  "https://www.betonjayareadymix.com/p/jasa-borongan-bore-pile-rumah.html": "Jasa Borongan Bore Pile Rumah",
@@ -742,9 +928,10 @@ const urlMappingJasaBoronganBorePileFromMoneyMasterMoneyPage= {
  "https://www.betonjayareadymix.com/p/jasa-borongan-bore-pile-30cm.html": "Jasa Borongan Bore Pile 30cm",
  "https://www.betonjayareadymix.com/p/jasa-borongan-bore-pile-hidrolik.html": "Jasa Borongan Bore Pile Hidrolik",
  "https://www.betonjayareadymix.com/p/jasa-borongan-bore-pile-manual.html": "Jasa Borongan Bore Pile Manual"
-	
+*/
 };
 const urlMappingHargaJasaBoronganBorePileFromMoneyMasterMoneyPage= { 
+ /*ini semua belum kami draft
  "https://www.betonjayareadymix.com/p/harga-jasa-borongan-bore-pile-promo.html": "Harga Jasa Borongan Bore Pile Promo",
  "https://www.betonjayareadymix.com/p/harga-jasa-borongan-bore-pile-ruko.html": "Harga Jasa Borongan Bore Pile Ruko",
  "https://www.betonjayareadymix.com/p/harga-jasa-borongan-bore-pile-rumah.html": "Harga Jasa Borongan Bore Pile Rumah",
@@ -758,27 +945,11 @@ const urlMappingHargaJasaBoronganBorePileFromMoneyMasterMoneyPage= {
  "https://www.betonjayareadymix.com/p/harga-jasa-borongan-bore-pile-30cm.html": "Harga Jasa Borongan Bore Pile 30cm",
  "https://www.betonjayareadymix.com/p/harga-jasa-borongan-bore-pile-hidrolik.html": "Harga Jasa Borongan Bore Pile Hidrolik",
  "https://www.betonjayareadymix.com/p/harga-jasa-borongan-bore-pile-manual.html": "Harga Jasa Borongan Bore Pile Manual"
-	
+*/
 };
-
-const urlMappingJasaPengeboranBorePileFromMoneyMasterMoneyPage= { 
- "https://www.betonjayareadymix.com/p/jasa-pengeboran-bore-pile-ruko.html": "Jasa Pengeboran Bore Pile Ruko",
- "https://www.betonjayareadymix.com/p/jasa-pengeboran-bore-pile-rumah.html": "Jasa Pengeboran Bore Pile Rumah",
- "https://www.betonjayareadymix.com/p/jasa-pengeboran-bore-pile-industri.html": "Jasa Pengeboran Bore Pile Industri",
- "https://www.betonjayareadymix.com/p/jasa-pengeboran-bore-pile-komersial.html": "Jasa Pengeboran Bore Pile Komersial",
- "https://www.betonjayareadymix.com/p/jasa-pengeboran-bore-pile-perumahan.html": "Jasa Pengeboran Bore Pile Perumahan",
- "https://www.betonjayareadymix.com/p/jasa-pengeboran-bore-pile-gedung.html": "Jasa Pengeboran Bore Pile Gedung",
- "https://www.betonjayareadymix.com/p/jasa-pengeboran-bore-pile-pondasi.html": "Jasa Pengeboran Bore Pile Pondasi",
- "https://www.betonjayareadymix.com/p/jasa-pengeboran-bore-pile-per-meter.html": "Jasa Pengeboran Bore Pile Per Meter",
- "https://www.betonjayareadymix.com/p/jasa-pengeboran-bore-pile-40cm.html": "Jasa Pengeboran Bore Pile 40cm",
- "https://www.betonjayareadymix.com/p/jasa-pengeboran-bore-pile-30cm.html": "Jasa Pengeboran Bore Pile 30cm",
- "https://www.betonjayareadymix.com/p/jasa-pengeboran-bore-pile-hidrolik.html": "Jasa Pengeboran Bore Pile Hidrolik",
- "https://www.betonjayareadymix.com/p/jasa-pengeboran-bore-pile-manual.html": "Jasa Pengeboran Bore Pile Manual"
-	
-};
-
 
 const urlMappingJasaStraussPileFromMoneyMasterMoneyPage= { 	
+/*
  "https://www.betonjayareadymix.com/p/jasa-strauss-pile-hidrolik.html": "Jasa Bore Pile Hidrolik",
  "https://www.betonjayareadymix.com/p/jasa-strauss-pile-manual.html": "Jasa Strauss Pile Manual",
  "https://www.betonjayareadymix.com/p/jasa-strauss-pile-rotary.html": "Jasa Strauss Pile Rotary",
@@ -805,9 +976,10 @@ const urlMappingJasaStraussPileFromMoneyMasterMoneyPage= {
  "https://www.betonjayareadymix.com/p/jasa-strauss-pile-per-meter.html": "Jasa Strauss Pile Per Meter",
  "https://www.betonjayareadymix.com/p/jasa-strauss-pile-per-titik.html": "Jasa Strauss Pile Per Titik",
  "https://www.betonjayareadymix.com/p/jasa-strauss-pile-pondasi.html": "Jasa Strauss Pile Pondasi"
-	
+*/
 };
 const urlMappingHargaJasaStraussPileFromMoneyMasterMoneyPage= { 	
+ /*
  "https://www.betonjayareadymix.com/p/harga-jasa-strauss-pile-hidrolik.html": "Harga Jasa Strauss Pile Hidrolik",
  "https://www.betonjayareadymix.com/p/harga-jasa-strauss-pile-manual.html": "Harga Jasa Strauss Pile Manual",
  "https://www.betonjayareadymix.com/p/harga-jasa-strauss-pile-rotary.html": "Harga Jasa Strauss Pile Rotary",
@@ -834,10 +1006,11 @@ const urlMappingHargaJasaStraussPileFromMoneyMasterMoneyPage= {
  "https://www.betonjayareadymix.com/p/harga-jasa-strauss-pile-per-meter.html": "Harga Jasa Strauss Pile Per Meter",
  "https://www.betonjayareadymix.com/p/harga-jasa-strauss-pile-per-titik.html": "Harga Jasa Strauss Pile Per Titik",
  "https://www.betonjayareadymix.com/p/harga-jasa-strauss-pile-pondasi.html": "Harga Jasa Strauss Pile Pondasi"
-	
+*/
 };
 
 const urlMappingJasaBoronganStraussPileFromMoneyMasterMoneyPage= { 	
+ /*
  "https://www.betonjayareadymix.com/p/jasa-borongan-strauss-pile-30cm.html": "Jasa Borongan Strauss Pile 30cm",
  "https://www.betonjayareadymix.com/p/jasa-borongan-strauss-pile-40cm.html": "Jasa Borongan Strauss Pile 40cm",
  "https://www.betonjayareadymix.com/p/jasa-borongan-strauss-pile-50cm.html": "Jasa Borongan Strauss Pile 50cm",
@@ -856,9 +1029,11 @@ const urlMappingJasaBoronganStraussPileFromMoneyMasterMoneyPage= {
  "https://www.betonjayareadymix.com/p/jasa-borongan-strauss-pile-9-meter.html": "Jasa Borongan Strauss Pile 9 Meter",
  "https://www.betonjayareadymix.com/p/jasa-borongan-strauss-pile-6-meter.html": "Jasa Borongan Strauss Pile 6 Meter",
  "https://www.betonjayareadymix.com/p/jasa-borongan-strauss-pile-mesin.html": "Jasa Borongan Strauss Pile Mesin"
+*/
 	
 };
 const urlMappingHargaJasaBoronganStraussPileFromMoneyMasterMoneyPage= { 	
+ /*
  "https://www.betonjayareadymix.com/p/harga-jasa-borongan-strauss-pile-30cm.html": "Harga Jasa Borongan Strauss Pile 30cm",
  "https://www.betonjayareadymix.com/p/harga-jasa-borongan-strauss-pile-40cm.html": "Harga Jasa Borongan Strauss Pile 40cm",
  "https://www.betonjayareadymix.com/p/harga-jasa-borongan-strauss-pile-50cm.html": "Harga Jasa Borongan Strauss Pile 50cm",
@@ -877,10 +1052,11 @@ const urlMappingHargaJasaBoronganStraussPileFromMoneyMasterMoneyPage= {
  "https://www.betonjayareadymix.com/p/harga-jasa-borongan-strauss-pile-9-meter.html": "Harga Jasa Borongan Strauss Pile 9 Meter",
  "https://www.betonjayareadymix.com/p/harga-jasa-borongan-strauss-pile-6-meter.html": "Harga Jasa Borongan Strauss Pile 6 Meter",
  "https://www.betonjayareadymix.com/p/harga-jasa-borongan-strauss-pile-mesin.html": "Harga Jasa Borongan Strauss Pile Mesin"
-	
+*/
 };
 	 
 const urlMappingTukangSumurBorFromMoneyMasterMoneyPage = {
+ /*
   "https://www.betonjayareadymix.com/p/tukang-sumur-bor-dalam.html": "Tukang Sumur Bor Dalam",
   "https://www.betonjayareadymix.com/p/tukang-sumur-bor-dangkal.html": "Tukang Sumur Bor Dangkal",
   "https://www.betonjayareadymix.com/p/tukang-sumur-bor-borongan.html": "Tukang Sumur Bor Borongan",
@@ -898,11 +1074,13 @@ const urlMappingTukangSumurBorFromMoneyMasterMoneyPage = {
   "https://www.betonjayareadymix.com/p/tukang-sumur-bor-industri.html": "Tukang Sumur Bor Industri",
   "https://www.betonjayareadymix.com/p/tukang-sumur-bor-proyek.html": "Tukang Sumur Bor Proyek",
   "https://www.betonjayareadymix.com/p/tukang-sumur-bor-perumahan.html": "Tukang Sumur Bor Perumahan"
+*/
 	
 };
 
 
 const urlMappingJasaCoringFromMoneyMasterMoneyPage = {
+	/*
   "https://www.betonjayareadymix.com/p/jasa-coring-beton.html": "Jasa Coring Beton",
  "https://www.betonjayareadymix.com/p/pengeboran-beton-instalasi-pipa.html": "Pengeboran Beton Instalasi Pipa",
   "https://www.betonjayareadymix.com/p/spesifikasi-jasa-coring-beton.html": "Spesifikasi Jasa Coring Beton",
@@ -926,7 +1104,7 @@ const urlMappingJasaCoringFromMoneyMasterMoneyPage = {
   "https://www.betonjayareadymix.com/p/jasa-coring-aspal.html": "Jasa Coring Aspal",
   "https://www.betonjayareadymix.com/p/jasa-coring-tangga.html": "Jasa Coring Tangga"
 	
-	
+*/
 };
 
 const urlMappingJasaPerkuatanTanahBridgeFromSub2Sub1 = {
@@ -2186,7 +2364,22 @@ console.log('[jasa-kons] 📄 File loaded, waiting for DOM...');
     urlMappingJasaBuangPuingFromMoneyMasterMoneyPage,
     urlMappingJasaPengeboranBridgeFromSub2Sub1,
     urlMappingJasaPengeboranFromSub1MoneyMaster,
+	urlMappingBorePileMMToMP,
+	urlMappingBorePileMMToVariant,
+	urlMappingHargaJasaBorePileMPToVariant,
+	urlMappingJasaStraussPileMMToVariant,
+	urlMappingJasaStraussPileMMToMP,
+	urlMappingHargaJasaStraussPileMPToVariant,
+
+
+	urlMappingJasaCoringMMToMP,
+	urlMappingJasaCoringMMToVariant,
+	urlMappingJasaBorMMToMP,
+	urlMappingJasaBorBetonMPToVariant,
+	  
+	  
     urlMappingHargaJasaPengeboranFromSub1MoneyMaster,
+	  
     urlMappingJasaPerkuatanTanahBridgeFromSub2Sub1,
     urlMappingJasaPerkuatanTanahFromSub1MoneyMaster,
     urlMappingJasaPembatasPengamanBridgeFromSub2Sub1,
@@ -2261,8 +2454,7 @@ console.log('[jasa-kons] 📄 File loaded, waiting for DOM...');
     urlMappingHargaJasaBorePileMurahFromMoneyMasterMoneyPage,
     urlMappingJasaBoronganBorePileFromMoneyMasterMoneyPage,
 	urlMappingHargaJasaBoronganBorePileFromMoneyMasterMoneyPage,
-	  
-    urlMappingJasaPengeboranBorePileFromMoneyMasterMoneyPage,
+
     urlMappingJasaStraussPileFromMoneyMasterMoneyPage,
 	urlMappingHargaJasaStraussPileFromMoneyMasterMoneyPage,
 	  
@@ -3387,6 +3579,149 @@ if (urlMappingPerbaikanBangunanBridgeFromSub2Sub1[cleanUrlJasaKons]) {
         'JASA_KONSTRUKSI'
     );
     }	
+	
+	if (urlMappingBorePileMMToMP[cleanUrlJasaKons]) {
+  	generateBreadcrumbShared(
+        urlMappingBorePileMMToMP,
+        cleanUrlJasaKons,
+       [
+            { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
+            { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
+            { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
+            { name: 'Jasa Bore Pile', url: 'https://www.betonjayareadymix.com/p/jasa-bore-pile.html' }
+
+        ],
+        'JASA_KONSTRUKSI'
+    );
+    }
+if (urlMappingBorePileMMToVariant[cleanUrlJasaKons]) {
+  	generateBreadcrumbShared(
+        urlMappingBorePileMMToVariant,
+        cleanUrlJasaKons,
+       [
+            { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
+            { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
+            { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
+            { name: 'Jasa Bore Pile', url: 'https://www.betonjayareadymix.com/p/jasa-bore-pile.html' }
+
+        ],
+        'JASA_KONSTRUKSI'
+    );
+    }
+  if (urlMappingHargaJasaBorePileMPToVariant[cleanUrlJasaKons]) {
+  	generateBreadcrumbShared(
+        urlMappingHargaJasaBorePileMPToVariant,
+        cleanUrlJasaKons,
+       [
+            { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
+            { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
+            { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
+            { name: 'Jasa Bore Pile', url: 'https://www.betonjayareadymix.com/p/jasa-bore-pile.html' },
+            { name: 'Harga Jasa Bore Pile', url: 'https://www.betonjayareadymix.com/p/harga-jasa-bore-pile.html' }
+
+        ],
+        'JASA_KONSTRUKSI'
+    );
+    }
+    if (urlMappingJasaStraussPileMMToVariant[cleanUrlJasaKons]) {
+  	generateBreadcrumbShared(
+        urlMappingJasaStraussPileMMToVariant,
+        cleanUrlJasaKons,
+       [
+            { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
+            { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
+            { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
+            { name: 'Jasa Strauss Pile', url: 'https://www.betonjayareadymix.com/p/jasa-strauss-pile.html' }
+
+        ],
+        'JASA_KONSTRUKSI'
+    );
+    }
+	if (urlMappingJasaStraussPileMMToMP[cleanUrlJasaKons]) {
+  	generateBreadcrumbShared(
+        urlMappingJasaStraussPileMMToMP,
+        cleanUrlJasaKons,
+       [
+            { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
+            { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
+            { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
+            { name: 'Jasa Strauss Pile', url: 'https://www.betonjayareadymix.com/p/jasa-strauss-pile.html' }
+
+        ],
+        'JASA_KONSTRUKSI'
+    );
+    }
+	
+   if (urlMappingHargaJasaStraussPileMPToVariant[cleanUrlJasaKons]) {
+  	generateBreadcrumbShared(
+        urlMappingHargaJasaStraussPileMPToVariant,
+        cleanUrlJasaKons,
+       [
+            { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
+            { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
+            { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
+            { name: 'Jasa Strauss Pile', url: 'https://www.betonjayareadymix.com/p/jasa-strauss-pile.html' },
+            { name: 'Harga Jasa Strauss Pile', url: 'https://www.betonjayareadymix.com/p/harga-jasa-strauss-pile.html' }
+
+        ],
+        'JASA_KONSTRUKSI'
+    );
+    }
+	
+   if (urlMappingJasaCoringMMToMP[cleanUrlJasaKons]) {
+  	generateBreadcrumbShared(
+        urlMappingJasaCoringMMToMP,
+        cleanUrlJasaKons,
+       [
+            { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
+            { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
+            { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
+            { name: 'Jasa Coring', url: 'https://www.betonjayareadymix.com/p/jasa-coring.html' }
+        ],
+        'JASA_KONSTRUKSI'
+    );
+    }
+   if (urlMappingJasaCoringMMToVariant[cleanUrlJasaKons]) {
+  	generateBreadcrumbShared(
+        urlMappingJasaCoringMMToVariant,
+        cleanUrlJasaKons,
+       [
+            { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
+            { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
+            { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
+            { name: 'Jasa Coring', url: 'https://www.betonjayareadymix.com/p/jasa-coring.html' }
+        ],
+        'JASA_KONSTRUKSI'
+    );
+    }
+  if (urlMappingJasaBorMMToMP[cleanUrlJasaKons]) {
+  	generateBreadcrumbShared(
+        urlMappingJasaBorMMToMP,
+        cleanUrlJasaKons,
+       [
+            { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
+            { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
+            { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
+            { name: 'Jasa Bor', url: 'https://www.betonjayareadymix.com/p/jasa-bor.html' }
+        ],
+        'JASA_KONSTRUKSI'
+    );
+    }
+   if (urlMappingJasaBorBetonMPToVariant[cleanUrlJasaKons]) {
+  	generateBreadcrumbShared(
+        urlMappingJasaBorBetonMPToVariant,
+        cleanUrlJasaKons,
+       [
+            { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
+            { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
+            { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
+            { name: 'Jasa Bor', url: 'https://www.betonjayareadymix.com/p/jasa-bor.html' },
+            { name: 'Jasa Bor Beton', url: 'https://www.betonjayareadymix.com/p/jasa-bor-beton.html' }
+        ],
+        'JASA_KONSTRUKSI'
+    );
+    }
+	
 	if (urlMappingHargaJasaPengeboranFromSub1MoneyMaster[cleanUrlJasaKons]) {
   	generateBreadcrumbShared(
         urlMappingHargaJasaPengeboranFromSub1MoneyMaster,
@@ -4494,21 +4829,6 @@ if (urlMappingJasaBorFromMoneyMasterMoneyPage[cleanUrlJasaKons]) {
             { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html'},
             { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html'},
             { name: 'Harga Jasa Borongan Bore Pile', url: 'https://www.betonjayareadymix.com/p/harga-jasa-borongan-bore-pile.html'}
-        ],
-        'JASA_KONSTRUKSI'
-    );
-    }
-	
-    if (urlMappingJasaPengeboranBorePileFromMoneyMasterMoneyPage[cleanUrlJasaKons]) {
-	
-	generateBreadcrumbShared(
-        urlMappingJasaPengeboranBorePileFromMoneyMasterMoneyPage,
-        cleanUrlJasaKons,
-        [
-            { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
-            { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html'},
-            { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html'},
-            { name: 'Jasa Pengeboran Bore Pile', url: 'https://www.betonjayareadymix.com/p/jasa-pengeboran-bore-pile.html'}
         ],
         'JASA_KONSTRUKSI'
     );
