@@ -360,13 +360,22 @@ const urlMappingJasaCoringBetonFromMoneyPageVariant = {
   "https://www.betonjayareadymix.com/2018/11/jasa-core-drill.html": "Jasa Core Drill"
 };
 
-// 🔥 BARU: Mapping untuk 4 URL yang terdeteksi variant/sub-variant
-const urlMappingJasaCoringBetonFromVariantSubVariant = {
-  "https://www.betonjayareadymix.com/2018/11/layanan-core-drill-terpercaya.html": "Layanan Core Drill Terpercaya",
+// ═════════════════════════════════════════════════════════════════════
+// CLUSTER 3: JASA CORING BETON (Konsolidasi Sinonim)
+// ═════════════════════════════════════════════════════════════════════
+const urlMappingJasaCoringBetonFromMoneyPageToVariant = {
+  // ✅ PERTAHANKAN: Variant Aplikasi Spesifik
   "https://www.betonjayareadymix.com/2018/11/jasa-bor-beton-saluran-kabel.html": "Jasa Bor Beton Saluran Kabel",
   "https://www.betonjayareadymix.com/2018/11/pengeboran-beton-sistem-hvac.html": "Pengeboran Beton Sistem HVAC",
-  "https://www.betonjayareadymix.com/2018/11/jasa-core-drill-beton.html": "Jasa Core Drill Beton"
+  "https://www.betonjayareadymix.com/2018/11/spesifikasi-jasa-coring-beton.html": "Spesifikasi Jasa Coring Beton",
+  "https://www.betonjayareadymix.com/2018/11/ukuran-jasa-coring-beton.html": "Ukuran Jasa Coring Beton"
+  // ✅ PERTAHANKAN: Sinonim utama yang sudah punya traffic (opsional, tapi lebih baik di-redirect ke induk agar otoritas menyatu)
+//  "https://www.betonjayareadymix.com/2018/11/jasa-core-drill.html": "Jasa Core Drill" 
 };
+
+// ❌ HAPUS DARI MAPPING & REDIRECT 301 ke induk (jasa-coring-beton.html):
+// - layanan-core-drill-terpercaya.html (Thin content)
+// - jasa-core-drill-beton.html (Duplikat intent dengan jasa-coring-beton)
 
 const urlMappingJasaCoringBetonFromMoneyPageMoneyChild = {
   "https://www.betonjayareadymix.com/2018/09/jasa-coring-beton-terdekat.html": "Jasa Coring Beton Terdekat",
@@ -828,7 +837,7 @@ function initJasaPengeboranPost() {
                 { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
                 { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
                 { name: 'Jasa Bor', url: 'https://www.betonjayareadymix.com/p/jasa-bor.html' },
-                { name: 'Jasa Bor Sumur', url: 'https://www.betonjayareadymix.com/p/jasa-bor-sumur.html' }
+                { name: 'Harga Jasa Bor Sumur', url: 'https://www.betonjayareadymix.com/p/harga-jasa-bor-sumur.html' }
             ],
             'JASA_KONSTRUKSI'
         );
