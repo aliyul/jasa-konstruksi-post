@@ -585,6 +585,10 @@ const urlMappingJasaCoringMMToMP = {
   // 2. Halaman Transaksi & Pricing Hub (Konversi)
   "https://www.betonjayareadymix.com/p/harga-jasa-coring-beton.html": "Harga Jasa Coring Beton"
 };
+const urlMappingJasaCoringBetonMPToVariant = {
+"https://www.betonjayareadymix.com/p/spesifikasi-jasa-coring-beton.html": "Spesifikasi Jasa Coring Beton",
+  "https://www.betonjayareadymix.com/p/ukuran-jasa-coring-beton.html": "Ukuran Jasa Coring Beton"
+};
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: jasa-coring (Money-Master)
 // ➔ CHILD: Variant (Aplikasi Struktur, Metode, Satuan)
@@ -613,22 +617,20 @@ const urlMappingJasaCoringMMToVariant = {
   "https://www.betonjayareadymix.com/p/jasa-coring-manual.html": "Jasa Coring Manual",
   "https://www.betonjayareadymix.com/p/jasa-coring-hidrolik.html": "Jasa Coring Hidrolik",
   "https://www.betonjayareadymix.com/p/jasa-coring-per-titik.html": "Jasa Coring Per Titik",
-  "https://www.betonjayareadymix.com/p/jasa-coring-per-meter.html": "Jasa Coring Per Meter",
-  "https://www.betonjayareadymix.com/p/spesifikasi-jasa-coring-beton.html": "Spesifikasi Jasa Coring Beton",
-  "https://www.betonjayareadymix.com/p/ukuran-jasa-coring-beton.html": "Ukuran Jasa Coring Beton",
+  "https://www.betonjayareadymix.com/p/jasa-coring-per-meter.html": "Jasa Coring Per Meter"
 
   // ─── Variant: Material Bangunan (Struktural) ───
-  "https://www.betonjayareadymix.com/p/jasa-bor-dinding.html": "Jasa Bor Dinding",
-  "https://www.betonjayareadymix.com/p/jasa-bor-lantai.html": "Jasa Bor Lantai",
-  "https://www.betonjayareadymix.com/p/jasa-bor-atap.html": "Jasa Bor Atap",
+ // "https://www.betonjayareadymix.com/p/jasa-bor-dinding.html": "Jasa Bor Dinding",
+//  "https://www.betonjayareadymix.com/p/jasa-bor-lantai.html": "Jasa Bor Lantai",
+//  "https://www.betonjayareadymix.com/p/jasa-bor-atap.html": "Jasa Bor Atap",
   
   // ─── Variant: Material Finishing/Keras (Core Drilling Spesifik) ───
-  "https://www.betonjayareadymix.com/p/jasa-bor-keramik.html": "Jasa Bor Keramik",
-  "https://www.betonjayareadymix.com/p/jasa-bor-granit.html": "Jasa Bor Granit",
-  "https://www.betonjayareadymix.com/p/jasa-bor-marmer.html": "Jasa Bor Marmer",
+ // "https://www.betonjayareadymix.com/p/jasa-bor-keramik.html": "Jasa Bor Keramik",
+ // "https://www.betonjayareadymix.com/p/jasa-bor-granit.html": "Jasa Bor Granit",
+ // "https://www.betonjayareadymix.com/p/jasa-bor-marmer.html": "Jasa Bor Marmer",
   
   // ─── Variant: Material Eksterior/Infrastruktur ───
-  "https://www.betonjayareadymix.com/p/jasa-bor-aspal.html": "Jasa Bor Aspal"
+//  "https://www.betonjayareadymix.com/p/jasa-bor-aspal.html": "Jasa Bor Aspal"
 };
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: jasa-bor (Money-Master)
@@ -2374,6 +2376,7 @@ console.log('[jasa-kons] 📄 File loaded, waiting for DOM...');
 
 	urlMappingJasaCoringMMToMP,
 	urlMappingJasaCoringMMToVariant,
+	urlMappingJasaCoringBetonMPToVariant,
 	urlMappingJasaBorMMToMP,
 	urlMappingJasaBorBetonMPToVariant,
 	  
@@ -3694,6 +3697,21 @@ if (urlMappingBorePileMMToVariant[cleanUrlJasaKons]) {
         'JASA_KONSTRUKSI'
     );
     }
+	if (urlMappingJasaCoringBetonMPToVariant[cleanUrlJasaKons]) {
+  	generateBreadcrumbShared(
+        urlMappingJasaCoringBetonMPToVariant,
+        cleanUrlJasaKons,
+       [
+            { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
+            { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
+            { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
+            { name: 'Jasa Coring', url: 'https://www.betonjayareadymix.com/p/jasa-coring.html' },
+            { name: 'Jasa Coring Beton', url: 'https://www.betonjayareadymix.com/p/jasa-coring-beton.html' }
+        ],
+        'JASA_KONSTRUKSI'
+    );
+    }
+	
   if (urlMappingJasaBorMMToMP[cleanUrlJasaKons]) {
   	generateBreadcrumbShared(
         urlMappingJasaBorMMToMP,
