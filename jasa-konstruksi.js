@@ -585,10 +585,7 @@ const urlMappingJasaCoringMMToMP = {
   // 2. Halaman Transaksi & Pricing Hub (Konversi)
   "https://www.betonjayareadymix.com/p/harga-jasa-coring-beton.html": "Harga Jasa Coring Beton"
 };
-const urlMappingJasaCoringBetonMPToVariant = {
-"https://www.betonjayareadymix.com/p/spesifikasi-jasa-coring-beton.html": "Spesifikasi Jasa Coring Beton",
-  "https://www.betonjayareadymix.com/p/ukuran-jasa-coring-beton.html": "Ukuran Jasa Coring Beton"
-};
+
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: jasa-coring (Money-Master)
 // ➔ CHILD: Variant (Aplikasi Struktur, Metode, Satuan)
@@ -2376,7 +2373,6 @@ console.log('[jasa-kons] 📄 File loaded, waiting for DOM...');
 
 	urlMappingJasaCoringMMToMP,
 	urlMappingJasaCoringMMToVariant,
-	urlMappingJasaCoringBetonMPToVariant,
 	urlMappingJasaBorMMToMP,
 	urlMappingJasaBorBetonMPToVariant,
 	  
@@ -3693,20 +3689,6 @@ if (urlMappingBorePileMMToVariant[cleanUrlJasaKons]) {
             { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
             { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
             { name: 'Jasa Coring', url: 'https://www.betonjayareadymix.com/p/jasa-coring.html' }
-        ],
-        'JASA_KONSTRUKSI'
-    );
-    }
-	if (urlMappingJasaCoringBetonMPToVariant[cleanUrlJasaKons]) {
-  	generateBreadcrumbShared(
-        urlMappingJasaCoringBetonMPToVariant,
-        cleanUrlJasaKons,
-       [
-            { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
-            { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
-            { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
-            { name: 'Jasa Coring', url: 'https://www.betonjayareadymix.com/p/jasa-coring.html' },
-            { name: 'Jasa Coring Beton', url: 'https://www.betonjayareadymix.com/p/jasa-coring-beton.html' }
         ],
         'JASA_KONSTRUKSI'
     );
