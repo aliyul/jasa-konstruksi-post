@@ -635,6 +635,7 @@ const urlMappingJasaCoringMMToVariant = {
 // ➔ CHILD: Money Page (Spesifikasi Layanan)
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingJasaBorMMToMP = {
+  "https://www.betonjayareadymix.com/p/jasa-bor-horizontal.html": "Jasa Bor Horizontal",
   "https://www.betonjayareadymix.com/p/jasa-bor-beton.html": "Jasa Bor Beton",
 	//fokus informasi
   "https://www.betonjayareadymix.com/p/jasa-bor-sumur.html": "Jasa Bor Sumur",
@@ -661,7 +662,6 @@ const urlMappingJasaBorBetonMPToVariant = {
 // ➔ CHILD: Variant (Metode)
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingJasaBorHorizontalMPToVariant = {
-//  "https://www.betonjayareadymix.com/p/jasa-bor-horizontal.html": "Jasa Bor Horizontal",
   // Tambahkan variant lain jika ada, misal:
   // "https://www.betonjayareadymix.com/p/jasa-bor-horizontal-mesin.html": "Jasa Bor Horizontal Mesin"
 };
