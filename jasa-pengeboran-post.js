@@ -62,19 +62,18 @@ const urlMappingHargaJasaBorSumurFromMoneyPageVariant = {
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-sumur-bor-per-meter.html": "Harga Jasa Sumur Bor Per Meter"
   */
 };
-const urlMappingHargaJasaBorSumurFromVariantSubVariant = {
-  //KONTEN GABUNG INFORMASI
+// 1B. Parent: Money Page (Khusus Harga)
+const urlMappingHargaJasaBorSumurFromMoneyPageToVariant = {
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-sumur-bor-berdasarkan-kedalaman.html": "Harga Jasa Sumur Bor Berdasarkan Kedalaman",
-  "https://www.betonjayareadymix.com/2019/08/harga-jasa-sumur-bor-150-meter.html": "Harga Jasa Sumur Bor 150 Meter",
-  "https://www.betonjayareadymix.com/2019/08/harga-jasa-sumur-bor-100-meter.html": "Harga Jasa Sumur Bor 100 Meter",
-  "https://www.betonjayareadymix.com/2019/08/harga-jasa-sumur-bor-60-meter.html": "Harga Jasa Sumur Bor 60 Meter",
-  "https://www.betonjayareadymix.com/2019/08/harga-jasa-sumur-bor-50-meter.html": "Harga Jasa Sumur Bor 50 Meter",
-  "https://www.betonjayareadymix.com/2019/08/harga-jasa-sumur-bor-40-meter.html": "Harga Jasa Sumur Bor 40 Meter",
-  "https://www.betonjayareadymix.com/2019/08/harga-jasa-sumur-bor-15-meter.html": "Harga Jasa Sumur Bor 15 Meter",
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-sumur-bor-10-meter.html": "Harga Jasa Sumur Bor 10 Meter",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-sumur-bor-15-meter.html": "Harga Jasa Sumur Bor 15 Meter",
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-sumur-bor-20-meter.html": "Harga Jasa Sumur Bor 20 Meter",
-  "https://www.betonjayareadymix.com/2019/08/harga-jasa-sumur-bor-30-meter.html": "Harga Jasa Sumur Bor 30 Meter"
-  
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-sumur-bor-30-meter.html": "Harga Jasa Sumur Bor 30 Meter",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-sumur-bor-40-meter.html": "Harga Jasa Sumur Bor 40 Meter",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-sumur-bor-50-meter.html": "Harga Jasa Sumur Bor 50 Meter",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-sumur-bor-60-meter.html": "Harga Jasa Sumur Bor 60 Meter",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-sumur-bor-100-meter.html": "Harga Jasa Sumur Bor 100 Meter",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-sumur-bor-150-meter.html": "Harga Jasa Sumur Bor 150 Meter"
 };
 
 const urlMappingJasaBorSumurFromMoneyPageVariant = {
@@ -87,7 +86,42 @@ const urlMappingJasaBorSumurFromMoneyPageVariant = {
     "https://www.betonjayareadymix.com/2019/08/jasa-bor-sumur-artesis.html": "Jasa Bor Sumur Artesis",
     "https://www.betonjayareadymix.com/2019/08/jasa-bor-sumur-rumahan.html": "Jasa Bor Sumur Rumahan",
     "https://www.betonjayareadymix.com/2019/08/jasa-bor-sumur-komersial.html": "Jasa Bor Sumur Komersial",
-    "https://www.betonjayareadymix.com/2019/08/jasa-bor-sumur-industri.html": "Jasa Bor Sumur Industri"
+    "https://www.betonjayareadymix.com/2019/08/jasa-bor-sumur-industri.html": "Jasa Bor Sumur Industri",
+
+    "https://www.betonjayareadymix.com/2019/08/jasa-bor-sumur-mesin.html": "Jasa Bor Sumur Mesin",
+     "https://www.betonjayareadymix.com/2019/08/jasa-bor-sumur-dalam.html": "Jasa Bor Sumur Dalam",
+  "https://www.betonjayareadymix.com/2019/08/jasa-bor-sumur-dangkal.html": "Jasa Bor Sumur Dangkal",
+
+    "https://www.betonjayareadymix.com/2019/08/jasa-bor-sumur-proyek.html": "Jasa Bor Sumur Proyek",
+  "https://www.betonjayareadymix.com/2019/08/jasa-bor-sumur-borongan.html": "Jasa Bor Sumur Borongan",
+  "https://www.betonjayareadymix.com/2019/08/jasa-bor-sumur-murah.html": "Jasa Bor Sumur Murah",
+  
+  // ─── SPESIFIKASI & FAKTOR (Variant Informasi) ───
+  "https://www.betonjayareadymix.com/2019/08/faktor-penentu-biaya-jasa-bor-sumur.html": "Faktor Penentu Biaya Jasa Bor Sumur",
+  "https://www.betonjayareadymix.com/2019/08/spesifikasi-jasa-sumur-bor.html": "Spesifikasi Jasa Sumur Bor",
+  "https://www.betonjayareadymix.com/2019/08/mutu-jasa-sumur-bor.html": "Mutu Jasa Sumur Bor"
+  
+    // ─── METODE PEMBORAN ───
+ // "https://www.betonjayareadymix.com/p/tukang-sumur-bor-manual.html": "Tukang Sumur Bor Manual",
+ // "https://www.betonjayareadymix.com/p/tukang-sumur-bor-hidrolik.html": "Tukang Sumur Bor Hidrolik",
+ // "https://www.betonjayareadymix.com/p/tukang-sumur-bor-auger.html": "Tukang Sumur Bor Auger",
+  //"https://www.betonjayareadymix.com/p/tukang-sumur-bor-rotary.html": "Tukang Sumur Bor Rotary",
+ // "https://www.betonjayareadymix.com/p/tukang-sumur-bor-jet-pump.html": "Tukang Sumur Bor Jet Pump",
+  
+  // ─── JENIS SUMUR / KEDALAMAN ───
+ // "https://www.betonjayareadymix.com/p/tukang-sumur-bor-dalam.html": "Tukang Sumur Bor Dalam",
+ // "https://www.betonjayareadymix.com/p/tukang-sumur-bor-dangkal.html": "Tukang Sumur Bor Dangkal",
+ // "https://www.betonjayareadymix.com/p/tukang-sumur-bor-artesis.html": "Tukang Sumur Bor Artesis",
+  
+  // ─── APLIKASI & SKALA PROYEK ───
+  /*
+  "https://www.betonjayareadymix.com/p/tukang-sumur-bor-rumahan.html": "Tukang Sumur Bor Rumahan",
+  "https://www.betonjayareadymix.com/p/tukang-sumur-bor-perumahan.html": "Tukang Sumur Bor Perumahan",
+  "https://www.betonjayareadymix.com/p/tukang-sumur-bor-komersial.html": "Tukang Sumur Bor Komersial",
+  "https://www.betonjayareadymix.com/p/tukang-sumur-bor-industri.html": "Tukang Sumur Bor Industri",
+  "https://www.betonjayareadymix.com/p/tukang-sumur-bor-proyek.html": "Tukang Sumur Bor Proyek",
+  "https://www.betonjayareadymix.com/p/tukang-sumur-bor-borongan.html": "Tukang Sumur Bor Borongan",
+*/
   
 };
 const urlMappingJasaBorSumurFromVariantSubVariant = {
@@ -537,7 +571,7 @@ function restoreCondition(conditionId) {
         urlMappingTukangSumurBorFromMoneyPageMoneyPage1,
         urlMappingTukangSumurBorFromMoneyMaster1MoneyChild,
         urlMappingHargaJasaBorSumurFromMoneyPageVariant,
-        urlMappingHargaJasaBorSumurFromVariantSubVariant,
+        urlMappingHargaJasaBorSumurFromMoneyPageToVariant,
         urlMappingJasaBorSumurFromMoneyPageVariant,
         urlMappingJasaBorSumurFromVariantSubVariant,
         urlMappingJasaBorSumurFromMoneyPageMoneyChild,
@@ -723,9 +757,9 @@ function initJasaPengeboranPost() {
             'JASA_KONSTRUKSI'
         );
     }
-    if (urlMappingHargaJasaBorSumurFromVariantSubVariant[cleanUrlJasaPengeboranPost]) {
+    if (urlMappingHargaJasaBorSumurFromMoneyPageToVariant[cleanUrlJasaPengeboranPost]) {
         generateBreadcrumbShared(
-            urlMappingHargaJasaBorSumurFromVariantSubVariant,
+            urlMappingHargaJasaBorSumurFromMoneyPageToVariant,
             cleanUrlJasaPengeboranPost,
             [
                 { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
@@ -733,7 +767,7 @@ function initJasaPengeboranPost() {
                 { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
                 { name: 'Jasa Bor', url: 'https://www.betonjayareadymix.com/p/jasa-bor.html' },
                 { name: 'Jasa Bor Sumur', url: 'https://www.betonjayareadymix.com/p/jasa-bor-sumur.html' },
-                { name: 'Jasa Sumur Bor Per Meter', url: 'https://www.betonjayareadymix.com/2019/08/jasa-sumur-bor-per-meter.html' }
+                { name: 'Harga Jasa Bor Sumur', url: 'https://www.betonjayareadymix.com/p/harga-jasa-bor-sumur.html' }
             ],
             'JASA_KONSTRUKSI'
         );
