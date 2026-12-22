@@ -634,6 +634,7 @@ const urlMappingJasaCoringMMToVariant = {
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingJasaBorMMToMP = {
   "https://www.betonjayareadymix.com/p/jasa-bor-horizontal.html": "Jasa Bor Horizontal",
+  "https://www.betonjayareadymix.com/p/harga-jasa-bor-horizontal.html": "Harga Jasa Bor Horizontal",
   "https://www.betonjayareadymix.com/p/jasa-bor-beton.html": "Jasa Bor Beton",
 	//fokus informasi
   "https://www.betonjayareadymix.com/p/jasa-bor-sumur.html": "Jasa Bor Sumur",
