@@ -613,7 +613,6 @@ function restoreCondition(conditionId) {
         urlMappingJasaBorTembokFromMoneyMaster1MoneyChild,
       
         urlMappingJasaCoringBetonFromMoneyPageVariant,
-       urlMappingJasaCoringBetonFromVariantSubVariant,
       urlMappingJasaCoringBetonFromMoneyPageMoneyChild,
       urlMappingHargaJasaCoringBetonFromMoneyPageMoneyChild,
    
@@ -859,23 +858,7 @@ function initJasaPengeboranPost() {
             'JASA_KONSTRUKSI'
         );
     }
-    // ─── CORING BETON (Sub Variant) ───
-    if (urlMappingJasaCoringBetonFromVariantSubVariant[cleanUrlJasaPengeboranPost]) {
-        generateBreadcrumbShared(
-            urlMappingJasaCoringBetonFromVariantSubVariant,
-            cleanUrlJasaPengeboranPost,
-            [
-                { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
-                { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
-                { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
-                { name: 'Jasa Coring', url: 'https://www.betonjayareadymix.com/p/jasa-coring.html' },
-                { name: 'Jasa Coring Beton', url: 'https://www.betonjayareadymix.com/p/jasa-coring-beton.html' },
-                { name: 'Jasa Core Drill', url: 'https://www.betonjayareadymix.com/2018/11/jasa-core-drill.html' }
-            ],
-            'JASA_KONSTRUKSI'
-        );
-    }
-    
+  
     // ─── CORING BETON (MONEY_CHILD) ───
     if (urlMappingJasaCoringBetonFromMoneyPageMoneyChild[cleanUrlJasaPengeboranPost]) {
         generateBreadcrumbShared(
