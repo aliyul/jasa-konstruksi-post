@@ -524,6 +524,7 @@ const urlMappingHargaJasaBorePileMPToVariant = {
   "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-per-titik.html": "Harga Jasa Bore Pile Per Titik",
   
   // Harga per Metode
+ "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-mini.html": "Harga Jasa Bore Pile Mini",
   "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-hidrolik.html": "Harga Jasa Bore Pile Hidrolik",
   "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile-manual.html": "Harga Jasa Bore Pile Manual",
   
@@ -640,7 +641,10 @@ const urlMappingJasaBorMMToMP = {
   "https://www.betonjayareadymix.com/p/jasa-bor-sumur.html": "Jasa Bor Sumur",
   //fokus harga
   "https://www.betonjayareadymix.com/p/harga-jasa-bor-sumur.html": "Harga Jasa Bor Sumur",
-  "https://www.betonjayareadymix.com/p/jasa-bor-tanah.html": "Jasa Bor Tanah"
+	//fokus informasi
+  "https://www.betonjayareadymix.com/p/jasa-bor-tanah.html": "Jasa Bor Tanah",
+	//fokus harga
+  "https://www.betonjayareadymix.com/p/harga-jasa-bor-tanah.html": "Harga Jasa Bor Tanah"
 };
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: jasa-bor-beton (Money-Master)
