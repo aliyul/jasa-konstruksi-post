@@ -472,13 +472,11 @@ const urlMappingJasaPengeboranBridgeFromSub2Sub1 = {
 const urlMappingJasaPengeboranFromSub1MoneyMaster = {
 	
  // "https://www.betonjayareadymix.com/p/jasa-pengeboran.html": "Jasa Pengeboran",
-
-  "https://www.betonjayareadymix.com/p/jasa-bore-pile.html": "Jasa Bore Pile",
-   "https://www.betonjayareadymix.com/p/jasa-strauss-pile.html": "Jasa Strauss Pile",
   //   "https://www.betonjayareadymix.com/p/jasa-borongan-strauss-pile.html": "Jasa Borongan Strauss Pile",  
 //  "https://www.betonjayareadymix.com/p/jasa-borongan-bore-pile.html": "Jasa Borongan Bore Pile", 
 //  "https://www.betonjayareadymix.com/p/jasa-bore-pile-murah.html": "Jasa Bore Pile Murah",  
-
+  "https://www.betonjayareadymix.com/p/jasa-bore-pile.html": "Jasa Bore Pile",
+   "https://www.betonjayareadymix.com/p/jasa-strauss-pile.html": "Jasa Strauss Pile",
     "https://www.betonjayareadymix.com/p/jasa-bor.html": "Jasa Bor",
   "https://www.betonjayareadymix.com/p/jasa-coring.html": "Jasa Coring"
 
@@ -487,13 +485,13 @@ const urlMappingJasaPengeboranFromSub1MoneyMaster = {
  // VARIANT JASA CORING "https://www.betonjayareadymix.com/p/core-drill-proyek-konstruksi.html": "Core Drill Proyek Konstruksi", 
 
 };
-const urlMappingBorePileMMToMP = {
+const urlMappingJasaBorePileMMToMP = {
   "https://www.betonjayareadymix.com/p/harga-jasa-bore-pile.html": "Harga Jasa Bore Pile" // MP
 };
 
 // 📂 PARENT: jasa-bore-pile (Money Master - INFORMASI)
 // ➔ CHILD: Variant (Metode, Aplikasi, Modifier)
-const urlMappingBorePileMMToVariant = {
+const urlMappingJasaBorePileMMToVariant = {
  // "https://www.betonjayareadymix.com/p/jasa-bore-pile.html": "Jasa Bore Pile", // MM
   
   // Metode & Tipe
@@ -2367,8 +2365,8 @@ console.log('[jasa-kons] 📄 File loaded, waiting for DOM...');
     urlMappingJasaBuangPuingFromMoneyMasterMoneyPage,
     urlMappingJasaPengeboranBridgeFromSub2Sub1,
     urlMappingJasaPengeboranFromSub1MoneyMaster,
-	urlMappingBorePileMMToMP,
-	urlMappingBorePileMMToVariant,
+	urlMappingJasaBorePileMMToMP,
+	urlMappingJasaBorePileMMToVariant,
 	urlMappingHargaJasaBorePileMPToVariant,
 	urlMappingJasaStraussPileMMToVariant,
 	urlMappingJasaStraussPileMMToMP,
@@ -3583,9 +3581,9 @@ if (urlMappingPerbaikanBangunanBridgeFromSub2Sub1[cleanUrlJasaKons]) {
     );
     }	
 	
-	if (urlMappingBorePileMMToMP[cleanUrlJasaKons]) {
+	if (urlMappingJasaBorePileMMToMP[cleanUrlJasaKons]) {
   	generateBreadcrumbShared(
-        urlMappingBorePileMMToMP,
+        urlMappingJasaBorePileMMToMP,
         cleanUrlJasaKons,
        [
             { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
@@ -3597,9 +3595,9 @@ if (urlMappingPerbaikanBangunanBridgeFromSub2Sub1[cleanUrlJasaKons]) {
         'JASA_KONSTRUKSI'
     );
     }
-if (urlMappingBorePileMMToVariant[cleanUrlJasaKons]) {
+if (urlMappingJasaBorePileMMToVariant[cleanUrlJasaKons]) {
   	generateBreadcrumbShared(
-        urlMappingBorePileMMToVariant,
+        urlMappingJasaBorePileMMToVariant,
         cleanUrlJasaKons,
        [
             { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
