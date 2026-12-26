@@ -313,6 +313,16 @@ const urlMappingJasaTiangPancangFromMoneyMasterMoneyChild = {
   "https://www.betonjayareadymix.com/2019/08/jasa-tiang-pancang-bogor.html": "Jasa Tiang Pancang Bogor",
   "https://www.betonjayareadymix.com/2019/08/jasa-tiang-pancang-jakarta.html": "Jasa Tiang Pancang Jakarta",
   "https://www.betonjayareadymix.com/2019/08/jasa-tiang-pancang-surabaya.html": "Jasa Tiang Pancang Surabaya",
+
+//CHILD TARGET KEYWORD JASA PONDASI TIANG PANCANG
+  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tiang-pancang-karawang.html": "Jasa Pondasi Tiang Pancang Karawang",
+  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tiang-pancang-bekasi.html": "Jasa Pondasi Tiang Pancang Bekasi",
+  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tiang-pancang-tangerang.html": "Jasa Pondasi Tiang Pancang Tangerang",
+  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tiang-pancang-depok.html": "Jasa Pondasi Tiang Pancang Depok",
+  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tiang-pancang-bogor.html": "Jasa Pondasi Tiang Pancang Bogor",
+  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tiang-pancang-jakarta.html": "Jasa Pondasi Tiang Pancang Jakarta",
+  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tiang-pancang-surabaya.html": "Jasa Pondasi Tiang Pancang Surabaya",
+  
 //CHILD TARGET KEYWORD JASA TIANG PANCANG
     "https://www.betonjayareadymix.com/2019/08/jasa-pancang-jakarta.html": "Jasa Pancang Jakarta",
   "https://www.betonjayareadymix.com/2019/08/jasa-pancang-bogor.html": "Jasa Pancang Bogor",
@@ -331,8 +341,17 @@ const urlMappingHargaJasaTiangPancangFromMoneyPageMoneyChild = {
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-tiang-pancang-bogor.html": "Harga Jasa Tiang Pancang Bogor",
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-tiang-pancang-karawang.html": "Harga Jasa Tiang Pancang Karawang",
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-tiang-pancang-bekasi.html": "Harga Jasa Tiang Pancang Bekasi",
-
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-tiang-pancang-surabaya.html": "Harga Jasa Tiang Pancang Surabaya",
+
+//CHILD TARGET KEYWORD HARGA JASA PONDASI TIANG PANCANG
+"https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tiang-pancang-karawang.html": "Harga Jasa Pondasi Tiang Pancang Karawang",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tiang-pancang-bekasi.html": "Harga Jasa Pondasi Tiang Pancang Bekasi",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tiang-pancang-tangerang.html": "Harga Jasa Pondasi Tiang Pancang Tangerang",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tiang-pancang-depok.html": "Harga Jasa Pondasi Tiang Pancang Depok",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tiang-pancang-bogor.html": "Harga Jasa Pondasi Tiang Pancang Bogor",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tiang-pancang-jakarta.html": "Harga Jasa Pondasi Tiang Pancang Jakarta",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tiang-pancang-surabaya.html": "Harga Jasa Pondasi Tiang Pancang Surabaya",
+  
 //child TARGGET KEYWORD HARGA JASA PANCANG
     "https://www.betonjayareadymix.com/2019/08/harga-jasa-pancang-jakarta.html": "Harga Jasa Pancang Jakarta",
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-pancang-bogor.html": "Harga Jasa Pancang Bogor",
@@ -420,10 +439,10 @@ const urlMappingJasaSheetPileFromMoneyMasterToChild = {
   "https://www.betonjayareadymix.com/2019/08/jasa-sheet-pile-karawang.html": "Jasa Sheet Pile Karawang",
   "https://www.betonjayareadymix.com/2019/08/jasa-sheet-pile-surabaya.html": "Jasa Sheet Pile Surabaya"
 };
-
+/*
 const urlMappingJasaPondasiTiangPancangFromVariantToMoneyChild = {
   // ✅ FIX: Hapus "Harga" dari label (URL-nya "jasa-...", bukan "harga-...")
-  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tiang-pancang-terdekat.html": "Jasa Pondasi Tiang Pancang Terdekat",
+  //"https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tiang-pancang-terdekat.html": "Jasa Pondasi Tiang Pancang Terdekat",
   "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tiang-pancang-karawang.html": "Jasa Pondasi Tiang Pancang Karawang",
   "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tiang-pancang-bekasi.html": "Jasa Pondasi Tiang Pancang Bekasi",
   "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tiang-pancang-tangerang.html": "Jasa Pondasi Tiang Pancang Tangerang",
@@ -432,7 +451,7 @@ const urlMappingJasaPondasiTiangPancangFromVariantToMoneyChild = {
   "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tiang-pancang-jakarta.html": "Jasa Pondasi Tiang Pancang Jakarta",
   "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tiang-pancang-surabaya.html": "Jasa Pondasi Tiang Pancang Surabaya"
 };
-
+*/
 const urlMappingJasaTiangPancangFromMoneyMasterSub2 = {
   //jadi sub2 informasi saja, Sub-Pillar 2 bukan karena posisinya di bawah siapa(LEVEL APA), JADI TETAP DI IDEAL NYA DIBAWAH JASA TIANG PANCANG MM
   //melainkan karena SIFAT KONTENNYA adalah Informasi (Edukasi), bukan Jualan (Transaksi, TAPI PRIBAOI SAYA INI COCOK NYA VARIANT FOKUS INFORMASI
@@ -441,18 +460,9 @@ const urlMappingJasaTiangPancangFromMoneyMasterSub2 = {
   "https://www.betonjayareadymix.com/2019/08/metode-jasa-tiang-pancang.html": "Metode Jasa Tiang Pancang"
 };
 
-const urlMappingHargaJasaPondasiTiangPancangFromMoneyPageMoneyPage1 = {
-  //"https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tiang-pancang-murah.html": "Harga Jasa Pondasi Tiang Pancang Murah",
-  //"https://www.betonjayareadymix.com/2019/08/harga-jasa-pancang-drop-hammer.html": "Harga Jasa Pancang Drop Hammer",
-  //"https://www.betonjayareadymix.com/2019/08/harga-jasa-pancang-spun-pile.html": "Harga Jasa Pancang Spun Pile",
-  //"https://www.betonjayareadymix.com/2019/08/harga-jasa-pancang-mini-pile.html": "Harga Jasa Pancang Mini Pile",
-  //"https://www.betonjayareadymix.com/2019/08/harga-jasa-pemasangan-mini-pile.html": "Harga Jasa Pemasangan Mini Pile",
-  //"https://www.betonjayareadymix.com/2019/08/harga-jasa-pancang-hidrolik.html": "Harga Jasa Pancang Hidrolik",
- //"https://www.betonjayareadymix.com/2019/08/harga-jasa-pemasangan-tiang-pancang.html": "Harga Jasa Pemasangan Tiang Pancang"
-};
-
+/*
 const urlMappingHargaJasaPondasiTiangPancangFromMoneyPageMoneyChild = {
-  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tiang-pancang-terdekat.html": "Harga Jasa Pondasi Tiang Pancang Terdekat",
+  //"https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tiang-pancang-terdekat.html": "Harga Jasa Pondasi Tiang Pancang Terdekat",
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tiang-pancang-karawang.html": "Harga Jasa Pondasi Tiang Pancang Karawang",
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tiang-pancang-bekasi.html": "Harga Jasa Pondasi Tiang Pancang Bekasi",
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tiang-pancang-tangerang.html": "Harga Jasa Pondasi Tiang Pancang Tangerang",
@@ -461,6 +471,7 @@ const urlMappingHargaJasaPondasiTiangPancangFromMoneyPageMoneyChild = {
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tiang-pancang-jakarta.html": "Harga Jasa Pondasi Tiang Pancang Jakarta",
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tiang-pancang-surabaya.html": "Harga Jasa Pondasi Tiang Pancang Surabaya"
 };
+*/
 
 const urlMappingJasaPondasiSumuranFromMoneyMaster1MoneyChild = {
   "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-sumuran-jakarta.html": "Jasa Pondasi Sumuran Jakarta",
@@ -490,8 +501,6 @@ const urlMappingJasaPondasiSumuranFromMoneyMaster1MoneyChild = {
         urlMappingJasaPondasiCakarAyamFromMoneyPageMoneyChild,
         urlMappingJasaPondasiTapakFromMoneyPageMoneyChild,
         urlMappingJasaTiangPancangFromMoneyMasterSub2,
-        urlMappingHargaJasaPondasiTiangPancangFromMoneyPageMoneyPage1,
-        urlMappingHargaJasaPondasiTiangPancangFromMoneyPageMoneyChild,
 
         urlMappingJasaPancangSpunPileFromMoneyPageToVariant,
        urlMappingJasaPancangSpunPileFromMoneyPageToMoneyChild,
@@ -515,8 +524,7 @@ const urlMappingJasaPondasiSumuranFromMoneyMaster1MoneyChild = {
         urlMappingJasaPencabutanSheetPileFromMoneyPageToVariant,
         urlMappingHargaJasaPemasanganSheetPileFromMoneyPageToVariant,
         urlMappingJasaSheetPileFromMoneyMasterToChild,
-      
-        urlMappingJasaPondasiTiangPancangFromVariantToMoneyChild,
+    
         urlMappingJasaPondasiSumuranFromMoneyMaster1MoneyChild
     ];
     
@@ -668,42 +676,9 @@ function initJasaPondasiPerkuatanTanah() {
     // ═══════════════════════════════════════════════════════
     // [BLOK 5] HARGA JASA PONDASI TIANG PANCANG (Money Page)
     // ═══════════════════════════════════════════════════════
-    
-    if (urlMappingHargaJasaPondasiTiangPancangFromMoneyPageMoneyPage1[cleanUrlJasaPondasiPerkuatanTanahKonsPost]) {
-        generateBreadcrumbShared(
-            urlMappingHargaJasaPondasiTiangPancangFromMoneyPageMoneyPage1,
-            cleanUrlJasaPondasiPerkuatanTanahKonsPost,
-            [
-                { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
-                { name: 'Daftar Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pondasi.html' },
-                { name: 'Perbandingan Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pondasi.html' },
-               // { name: 'Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/jasa-pondasi.html' },
-                { name: 'Jasa Tiang Pancang', url: 'https://www.betonjayareadymix.com/p/jasa-tiang-pancang.html' },
-                { name: 'Jasa Pondasi Tiang Pancang', url: 'https://www.betonjayareadymix.com/p/jasa-pondasi-tiang-pancang.html' }
-            ],
-            'JASA_KONSTRUKSI'
-        );
-    }
-    
     // ═══════════════════════════════════════════════════════
     // [BLOK 6] HARGA JASA PONDASI TIANG PANCANG (Money Child)
-    // ═══════════════════════════════════════════════════════
-    
-    if (urlMappingHargaJasaPondasiTiangPancangFromMoneyPageMoneyChild[cleanUrlJasaPondasiPerkuatanTanahKonsPost]) {
-        generateBreadcrumbShared(
-            urlMappingHargaJasaPondasiTiangPancangFromMoneyPageMoneyChild,
-            cleanUrlJasaPondasiPerkuatanTanahKonsPost,
-            [
-                { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
-                { name: 'Daftar Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pondasi.html' },
-                { name: 'Perbandingan Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pondasi.html' },
-                //{ name: 'Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/jasa-pondasi.html' },
-                { name: 'Jasa Tiang Pancang', url: 'https://www.betonjayareadymix.com/p/jasa-tiang-pancang.html' },
-                { name: 'Jasa Pondasi Tiang Pancang', url: 'https://www.betonjayareadymix.com/p/jasa-pondasi-tiang-pancang.html' }
-            ],
-            'JASA_KONSTRUKSI'
-        );
-    }
+    // ══════════════════════════════════════════════════════
 
   if (urlMappingJasaPancangSpunPileFromMoneyPageToVariant[cleanUrlJasaPondasiPerkuatanTanahKonsPost]) {
         generateBreadcrumbShared(
@@ -975,23 +950,6 @@ function initJasaPondasiPerkuatanTanah() {
                 { name: 'Daftar Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pondasi.html' },
                 { name: 'Perbandingan Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pondasi.html' },
                 { name: 'Jasa Sheet Pile', url: 'https://www.betonjayareadymix.com/p/jasa-sheet-pile.html' }
-            ],
-            'JASA_KONSTRUKSI'
-        );
-    }
-     
-    if (urlMappingJasaPondasiTiangPancangFromVariantToMoneyChild[cleanUrlJasaPondasiPerkuatanTanahKonsPost]) {
-        generateBreadcrumbShared(
-            urlMappingJasaPondasiTiangPancangFromVariantToMoneyChild,
-            cleanUrlJasaPondasiPerkuatanTanahKonsPost,
-            [
-                { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
-                { name: 'Daftar Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pondasi.html' },
-                { name: 'Perbandingan Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pondasi.html' },
-               // { name: 'Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/jasa-pondasi.html' },
-                { name: 'Jasa Tiang Pancang', url: 'https://www.betonjayareadymix.com/p/jasa-tiang-pancang.html' },
-                { name: 'Jasa Pancang', url: 'https://www.betonjayareadymix.com/p/jasa-pancang.html' },
-                { name: 'Jasa Pondasi Tiang Pancang', url: 'https://www.betonjayareadymix.com/p/jasa-pondasi-tiang-pancang.html' }
             ],
             'JASA_KONSTRUKSI'
         );
