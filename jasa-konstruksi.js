@@ -511,7 +511,8 @@ const urlMappingJasaBorePileMMToVariant = {
   "https://www.betonjayareadymix.com/p/jasa-borongan-bore-pile.html": "Jasa Borongan Bore Pile",
   "https://www.betonjayareadymix.com/p/jasa-bore-pile-30cm.html": "Jasa Bore Pile 30cm",
   "https://www.betonjayareadymix.com/p/jasa-bore-pile-50cm.html": "Jasa Bore Pile 50cm",
-  "https://www.betonjayareadymix.com/p/jasa-bore-pile-per-meter.html": "Jasa Bore Pile Per Meter"
+  "https://www.betonjayareadymix.com/p/jasa-bore-pile-per-meter.html": "Jasa Bore Pile Per Meter",
+  "https://www.betonjayareadymix.com/p/jasa-bore-pile-per-titik.html": "Jasa Bore Pile Per Titik"
 };
 
 // 📂 PARENT: harga-jasa-bore-pile (Money Page - HARGA)
