@@ -370,13 +370,13 @@ const urlMappingJasaCoringBetonFromMoneyPageToVariant = {
 // - layanan-core-drill-terpercaya.html (Thin content)
 // - jasa-core-drill-beton.html (Duplikat intent dengan jasa-coring-beton)
 const urlMappingJasaCoringFromMoneyMasterMoneyChild = {
-  "https://www.betonjayareadymix.com/2018/11/jasa-coring-surabaya.html": "Jasa Coring Beton Surabaya",
-  "https://www.betonjayareadymix.com/2018/11/jasa-coring-karawang.html": "Jasa Coring Beton Karawang",
-  "https://www.betonjayareadymix.com/2018/11/jasa-coring-depok.html": "Jasa Coring Beton Depok",
-  "https://www.betonjayareadymix.com/2018/11/jasa-coring-bogor.html": "Jasa Coring Beton Bogor",
-  "https://www.betonjayareadymix.com/2018/11/jasa-coring-bekasi.html": "Jasa Coring Beton Bekasi",
-  "https://www.betonjayareadymix.com/2018/11/jasa-coring-jakarta.html": "Jasa Coring Beton Jakarta",
-  "https://www.betonjayareadymix.com/2018/11/jasa-coring-tangerang.html": "Jasa Coring Beton Tangerang"
+  "https://www.betonjayareadymix.com/2018/11/jasa-coring-surabaya.html": "Jasa Coring Surabaya",
+  "https://www.betonjayareadymix.com/2018/11/jasa-coring-karawang.html": "Jasa Coring Karawang",
+  "https://www.betonjayareadymix.com/2018/11/jasa-coring-depok.html": "Jasa Coring Depok",
+  "https://www.betonjayareadymix.com/2018/11/jasa-coring-bogor.html": "Jasa Coring Bogor",
+  "https://www.betonjayareadymix.com/2018/11/jasa-coring-bekasi.html": "Jasa Coring Bekasi",
+  "https://www.betonjayareadymix.com/2018/11/jasa-coring-jakarta.html": "Jasa Coring Jakarta",
+  "https://www.betonjayareadymix.com/2018/11/jasa-coring-tangerang.html": "Jasa Coring Tangerang"
 };
 const urlMappingJasaCoringBetonFromMoneyPageMoneyChild = {
   "https://www.betonjayareadymix.com/2018/09/jasa-coring-beton-terdekat.html": "Jasa Coring Beton Terdekat",
@@ -391,12 +391,12 @@ const urlMappingJasaCoringBetonFromMoneyPageMoneyChild = {
 };
 
 const urlMappingHargaJasaCoringFromMoneyMasterMoneyChild = {
-  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-jakarta.html": "Harga Jasa Coring Beton Jakarta",
-  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-bogor.html": "Harga Jasa Coring Beton Bogor",
-  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-depok.html": "Harga Jasa Coring Beton Depok",
-  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-tangerang.html": "Harga Jasa Coring Beton Tangerang",
-  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-bekasi.html": "Harga Jasa Coring Beton Bekasi",
-  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-karawang.html": "Harga Jasa Coring Beton Karawang"
+  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-jakarta.html": "Harga Jasa Coring Jakarta",
+  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-bogor.html": "Harga Jasa Coring Bogor",
+  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-depok.html": "Harga Jasa Coring Depok",
+  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-tangerang.html": "Harga Jasa Coring Tangerang",
+  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-bekasi.html": "Harga Jasa Coring Bekasi",
+  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-karawang.html": "Harga Jasa Coring Karawang"
   
 };
 const urlMappingHargaJasaCoringBetonFromMoneyPageMoneyChild = {
