@@ -390,9 +390,16 @@ const urlMappingJasaCoringBetonFromMoneyPageMoneyChild = {
   "https://www.betonjayareadymix.com/2018/11/jasa-coring-beton-tangerang.html": "Jasa Coring Beton Tangerang"
 };
 
-
+const urlMappingHargaJasaCoringFromMoneyMasterMoneyChild = {
+  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-jakarta.html": "Harga Jasa Coring Beton Jakarta",
+  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-bogor.html": "Harga Jasa Coring Beton Bogor",
+  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-depok.html": "Harga Jasa Coring Beton Depok",
+  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-tangerang.html": "Harga Jasa Coring Beton Tangerang",
+  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-bekasi.html": "Harga Jasa Coring Beton Bekasi",
+  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-karawang.html": "Harga Jasa Coring Beton Karawang"
+  
+};
 const urlMappingHargaJasaCoringBetonFromMoneyPageMoneyChild = {
-
   "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-beton-terdekat.html": "Harga Jasa Coring Beton Terdekat",
   "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-beton-jakarta.html": "Harga Jasa Coring Beton Jakarta",
   "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-beton-bogor.html": "Harga Jasa Coring Beton Bogor",
@@ -615,6 +622,7 @@ function restoreCondition(conditionId) {
       
       urlMappingJasaCoringFromMoneyMasterMoneyChild,
       urlMappingJasaCoringBetonFromMoneyPageMoneyChild,
+      urlMappingHargaJasaCoringFromMoneyMasterMoneyChild,
       urlMappingHargaJasaCoringBetonFromMoneyPageMoneyChild,
    
         urlMappingJasaBorBetonFromMoneyMaster1MoneyChild,
@@ -888,7 +896,21 @@ function initJasaPengeboranPost() {
             'JASA_KONSTRUKSI'
         );
     }
-    if (urlMappingHargaJasaCoringBetonFromMoneyPageMoneyChild[cleanUrlJasaPengeboranPost]) {
+  
+    if (urlMappingHargaJasaCoringFromMoneyMasterMoneyChild[cleanUrlJasaPengeboranPost]) {
+        generateBreadcrumbShared(
+            urlMappingHargaJasaCoringFromMoneyMasterMoneyChild,
+            cleanUrlJasaPengeboranPost,
+            [
+                { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
+                { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
+                { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
+                { name: 'Jasa Coring', url: 'https://www.betonjayareadymix.com/p/jasa-coring.html' }
+            ],
+            'JASA_KONSTRUKSI'
+        );
+    }
+   if (urlMappingHargaJasaCoringBetonFromMoneyPageMoneyChild[cleanUrlJasaPengeboranPost]) {
         generateBreadcrumbShared(
             urlMappingHargaJasaCoringBetonFromMoneyPageMoneyChild,
             cleanUrlJasaPengeboranPost,
@@ -902,7 +924,6 @@ function initJasaPengeboranPost() {
             'JASA_KONSTRUKSI'
         );
     }
-  
     // ─── BOR TEMBOK (MONEY_PAGE) ───
     if (urlMappingJasaBorTembokFromMoneyMaster1MoneyPage[cleanUrlJasaPengeboranPost]) {
         generateBreadcrumbShared(
