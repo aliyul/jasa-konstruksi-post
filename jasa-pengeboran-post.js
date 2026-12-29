@@ -352,14 +352,7 @@ const urlMappingJasaBorTembokFromMoneyMaster1MoneyChild = {
   "https://www.betonjayareadymix.com/2019/08/jasa-bor-tembok-karawang.html": "Jasa Bor Tembok Karawang"
 };
 
-// ============================================================
-// [SUB2] - JASA CORING BETON (KATEGORI)
-// ============================================================
-// Hanya sisa 3 URL yang terdeteksi money-page
-const urlMappingJasaCoringBetonFromMoneyPageVariant = {
-  "https://www.betonjayareadymix.com/2018/11/jasa-core-drill.html": "Jasa Core Drill"
-};
-
+/*
 // ═════════════════════════════════════════════════════════════════════
 // CLUSTER 3: JASA CORING BETON (Konsolidasi Sinonim)
 // ═════════════════════════════════════════════════════════════════════
@@ -372,11 +365,19 @@ const urlMappingJasaCoringBetonFromMoneyPageToVariant = {
   // ✅ PERTAHANKAN: Sinonim utama yang sudah punya traffic (opsional, tapi lebih baik di-redirect ke induk agar otoritas menyatu)
 //  "https://www.betonjayareadymix.com/2018/11/jasa-core-drill.html": "Jasa Core Drill" 
 };
-
+*/
 // ❌ HAPUS DARI MAPPING & REDIRECT 301 ke induk (jasa-coring-beton.html):
 // - layanan-core-drill-terpercaya.html (Thin content)
 // - jasa-core-drill-beton.html (Duplikat intent dengan jasa-coring-beton)
-
+const urlMappingJasaCoringFromMoneyMasterMoneyChild = {
+  "https://www.betonjayareadymix.com/2018/11/jasa-coring-surabaya.html": "Jasa Coring Beton Surabaya",
+  "https://www.betonjayareadymix.com/2018/11/jasa-coring-karawang.html": "Jasa Coring Beton Karawang",
+  "https://www.betonjayareadymix.com/2018/11/jasa-coring-depok.html": "Jasa Coring Beton Depok",
+  "https://www.betonjayareadymix.com/2018/11/jasa-coring-bogor.html": "Jasa Coring Beton Bogor",
+  "https://www.betonjayareadymix.com/2018/11/jasa-coring-bekasi.html": "Jasa Coring Beton Bekasi",
+  "https://www.betonjayareadymix.com/2018/11/jasa-coring-jakarta.html": "Jasa Coring Beton Jakarta",
+  "https://www.betonjayareadymix.com/2018/11/jasa-coring-tangerang.html": "Jasa Coring Beton Tangerang"
+};
 const urlMappingJasaCoringBetonFromMoneyPageMoneyChild = {
   "https://www.betonjayareadymix.com/2018/09/jasa-coring-beton-terdekat.html": "Jasa Coring Beton Terdekat",
   "https://www.betonjayareadymix.com/2018/11/jasa-core-drill-beton-jakarta.html": "Jasa Core Drill Beton Jakarta",
@@ -612,7 +613,7 @@ function restoreCondition(conditionId) {
         urlMappingHargaJasaBorTembokFromMoneyPageMoneyPage1,
         urlMappingJasaBorTembokFromMoneyMaster1MoneyChild,
       
-        urlMappingJasaCoringBetonFromMoneyPageVariant,
+      urlMappingJasaCoringFromMoneyMasterMoneyChild,
       urlMappingJasaCoringBetonFromMoneyPageMoneyChild,
       urlMappingHargaJasaCoringBetonFromMoneyPageMoneyChild,
    
@@ -858,7 +859,20 @@ function initJasaPengeboranPost() {
             'JASA_KONSTRUKSI'
         );
     }
-  
+    
+    if (urlMappingJasaCoringFromMoneyMasterMoneyChild[cleanUrlJasaPengeboranPost]) {
+        generateBreadcrumbShared(
+            urlMappingJasaCoringFromMoneyMasterMoneyChild,
+            cleanUrlJasaPengeboranPost,
+            [
+                { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
+                { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
+                { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
+                { name: 'Jasa Coring', url: 'https://www.betonjayareadymix.com/p/jasa-coring.html' }
+            ],
+            'JASA_KONSTRUKSI'
+        );
+    }
     // ─── CORING BETON (MONEY_CHILD) ───
     if (urlMappingJasaCoringBetonFromMoneyPageMoneyChild[cleanUrlJasaPengeboranPost]) {
         generateBreadcrumbShared(
