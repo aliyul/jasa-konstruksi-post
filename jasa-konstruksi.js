@@ -610,7 +610,6 @@ const urlMappingJasaCoringMMToVariant = {
   // ─── APLIKASI INFRASTRUKTUR ───
   "https://www.betonjayareadymix.com/p/jasa-coring-jalan.html": "Jasa Coring Jalan",
   "https://www.betonjayareadymix.com/p/jasa-coring-aspal.html": "Jasa Coring Aspal",
-  "https://www.betonjayareadymix.com/p/pengeboran-beton-instalasi-pipa.html": "Pengeboran Beton Instalasi Pipa",
   
   // ─── METODE & SPESIFIKASI ───
   "https://www.betonjayareadymix.com/p/jasa-coring-manual.html": "Jasa Coring Manual",
@@ -630,6 +629,14 @@ const urlMappingJasaCoringMMToVariant = {
   
   // ─── Variant: Material Eksterior/Infrastruktur ───
 //  "https://www.betonjayareadymix.com/p/jasa-bor-aspal.html": "Jasa Bor Aspal"
+};
+const urlMappingJasaCoringBetonMPToVariant = {
+   "https://www.betonjayareadymix.com/p/jasa-coring-beton-per-titik.html": "Jasa Coring Beton Per Titik",
+   "https://www.betonjayareadymix.com/p/jasa-bor-beton-saluran-kabel.html": "Jasa Bor Beton Saluran Kabel",
+  "https://www.betonjayareadymix.com/p/pengeboran-beton-sistem-hvac.html": "Pengeboran Beton Sistem HVAC",
+    "https://www.betonjayareadymix.com/p/pengeboran-beton-instalasi-pipa.html": "Pengeboran Beton Instalasi Pipa",
+  "https://www.betonjayareadymix.com/p/spesifikasi-jasa-coring-beton.html": "Spesifikasi Jasa Coring Beton",
+  "https://www.betonjayareadymix.com/p/ukuran-jasa-coring-beton.html": "Ukuran Jasa Coring Beton"
 };
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: jasa-bor (Money-Master)
@@ -2379,6 +2386,8 @@ console.log('[jasa-kons] 📄 File loaded, waiting for DOM...');
 
 	urlMappingJasaCoringMMToMP,
 	urlMappingJasaCoringMMToVariant,
+	urlMappingJasaCoringBetonMPToVariant,
+	  
 	urlMappingJasaBorMMToMP,
 	urlMappingJasaBorBetonMPToVariant,
 	  
@@ -3695,6 +3704,20 @@ if (urlMappingJasaBorePileMMToVariant[cleanUrlJasaKons]) {
             { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
             { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
             { name: 'Jasa Coring', url: 'https://www.betonjayareadymix.com/p/jasa-coring.html' }
+        ],
+        'JASA_KONSTRUKSI'
+    );
+    }
+	if (urlMappingJasaCoringBetonMPToVariant[cleanUrlJasaKons]) {
+  	generateBreadcrumbShared(
+        urlMappingJasaCoringBetonMPToVariant,
+        cleanUrlJasaKons,
+       [
+            { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
+            { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
+            { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
+            { name: 'Jasa Coring', url: 'https://www.betonjayareadymix.com/p/jasa-coring.html' },
+            { name: 'Jasa Coring Beton', url: 'https://www.betonjayareadymix.com/p/jasa-coring-beton.html' }
         ],
         'JASA_KONSTRUKSI'
     );
