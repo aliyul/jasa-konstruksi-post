@@ -581,6 +581,8 @@ const urlMappingHargaJasaStraussPileMPToVariant = {
 // ➔ CHILD: Money Page (Informasi & Harga)
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingJasaCoringMMToMP = {
+	
+  "https://www.betonjayareadymix.com/p/harga-jasa-coring.html": "Harga Jasa Coring",
   // 1. Halaman Informasi & Edukasi (Trust Building)
   "https://www.betonjayareadymix.com/p/jasa-coring-beton.html": "Jasa Coring Beton",
   
