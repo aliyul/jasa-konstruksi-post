@@ -633,6 +633,7 @@ const urlMappingJasaCoringMMToVariant = {
 //  "https://www.betonjayareadymix.com/p/jasa-bor-aspal.html": "Jasa Bor Aspal"
 };
 const urlMappingJasaCoringBetonMPToVariant = {
+   "https://www.betonjayareadymix.com/p/jasa-coring-beton-murah.html": "Jasa Coring Beton Murah",
    "https://www.betonjayareadymix.com/p/jasa-coring-beton-per-titik.html": "Jasa Coring Beton Per Titik",
    "https://www.betonjayareadymix.com/p/jasa-bor-beton-saluran-kabel.html": "Jasa Bor Beton Saluran Kabel",
   "https://www.betonjayareadymix.com/p/pengeboran-beton-sistem-hvac.html": "Pengeboran Beton Sistem HVAC",
