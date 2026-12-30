@@ -849,25 +849,8 @@ function initJasaPengeboranPost() {
             ],
             'JASA_KONSTRUKSI'
         );
-    }
-  
+    }  
 
-    // ─── CORING BETON (Variant) ───
-    if (urlMappingJasaCoringBetonFromMoneyPageVariant[cleanUrlJasaPengeboranPost]) {
-        generateBreadcrumbShared(
-            urlMappingJasaCoringBetonFromMoneyPageVariant,
-            cleanUrlJasaPengeboranPost,
-            [
-                { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
-                { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
-                { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
-                { name: 'Jasa Coring', url: 'https://www.betonjayareadymix.com/p/jasa-coring.html' },
-                { name: 'Jasa Coring Beton', url: 'https://www.betonjayareadymix.com/p/jasa-coring-beton.html' }
-            ],
-            'JASA_KONSTRUKSI'
-        );
-    }
-    
     if (urlMappingJasaCoringFromMoneyMasterMoneyChild[cleanUrlJasaPengeboranPost]) {
         generateBreadcrumbShared(
             urlMappingJasaCoringFromMoneyMasterMoneyChild,
