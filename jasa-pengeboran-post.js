@@ -406,7 +406,8 @@ const urlMappingHargaJasaCoringBetonFromMoneyPageMoneyChild = {
   "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-beton-depok.html": "Harga Jasa Coring Beton Depok",
   "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-beton-tangerang.html": "Harga Jasa Coring Beton Tangerang",
   "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-beton-bekasi.html": "Harga Jasa Coring Beton Bekasi",
-  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-beton-karawang.html": "Harga Jasa Coring Beton Karawang"
+  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-beton-karawang.html": "Harga Jasa Coring Beton Karawang",
+  "https://www.betonjayareadymix.com/2018/11/harga-jasa-coring-beton-surabaya.html": "Harga Jasa Coring Beton Surabaya"
   
 };
 
