@@ -889,7 +889,8 @@ function initJasaPengeboranPost() {
                 { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
                 { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
                 { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
-                { name: 'Jasa Coring', url: 'https://www.betonjayareadymix.com/p/jasa-coring.html' }
+                { name: 'Jasa Coring', url: 'https://www.betonjayareadymix.com/p/jasa-coring.html' },
+                { name: 'Harga Jasa Coring', url: 'https://www.betonjayareadymix.com/p/harga-jasa-coring.html' }
             ],
             'JASA_KONSTRUKSI'
         );
@@ -903,7 +904,7 @@ function initJasaPengeboranPost() {
                 { name: 'Daftar Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pengeboran.html' },
                 { name: 'Perbandingan Jasa Pengeboran', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pengeboran.html' },
                 { name: 'Jasa Coring', url: 'https://www.betonjayareadymix.com/p/jasa-coring.html' },
-                { name: 'Jasa Coring Beton', url: 'https://www.betonjayareadymix.com/p/jasa-coring-beton.html' }
+                { name: 'Harga Jasa Coring Beton', url: 'https://www.betonjayareadymix.com/p/harga-jasa-coring-beton.html' }
             ],
             'JASA_KONSTRUKSI'
         );
