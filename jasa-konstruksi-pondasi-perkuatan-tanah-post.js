@@ -298,14 +298,28 @@ const urlMappingJasaJackingPileFromMoneyPageToMoneyChild = {
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-jacking-pile-bekasi.html": "Harga Jasa Jacking Pile Bekasi",
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-jacking-pile-karawang.html": "Harga Jasa Jacking Pile Karawang"
 };
-
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: jasa-jacking-pile (Money-Page) 
 // ➔ CHILD: Variant (Aplikasi Khusus)
 // ═════════════════════════════════════════════════════════════════════
 const urlMappingJasaJackingPileFromMoneyPageToVariant = {
-  "https://www.betonjayareadymix.com/2019/08/jasa-jacking-pile-basement.html": "Jasa Jacking Pile Basement",
-  "https://www.betonjayareadymix.com/2019/08/jasa-jacking-pile-dekat-bangunan-eksisting.html": "Jasa Jacking Pile Dekat Bangunan Eksisting"
+   // ─── BERDASARKAN UKURAN / DIMENSI (Paling sering dicari) ───
+  "https://www.betonjayareadymix.com/2019/08/jasa-jacking-pile-30x30.html": "Jasa Jacking Pile 30x30",
+  "https://www.betonjayareadymix.com/2019/08/jasa-jacking-pile-40x40.html": "Jasa Jacking Pile 40x40",
+  
+  // ─── BERDASARKAN APLIKASI PROYEK ───
+ "https://www.betonjayareadymix.com/2019/08/jasa-jacking-pile-basement.html": "Jasa Jacking Pile Basement",
+  "https://www.betonjayareadymix.com/2019/08/jasa-jacking-pile-rumah.html": "Jasa Jacking Pile Rumah",
+  "https://www.betonjayareadymix.com/2019/08/jasa-jacking-pile-ruko.html": "Jasa Jacking Pile Ruko",
+  "https://www.betonjayareadymix.com/2019/08/jasa-jacking-pile-gedung.html": "Jasa Jacking Pile Gedung",
+  
+  // ─── BERDASARKAN KEUNGGULAN SPESIFIK (Long-tail Keyword Emas) ───
+  "https://www.betonjayareadymix.com/2019/08/jasa-jacking-pile-tanpa-getaran.html": "Jasa Jacking Pile Tanpa Getaran",
+  
+  // ─── MODIFIER KOMERSIAL / SATUAN ───
+  "https://www.betonjayareadymix.com/2019/08/jasa-jacking-pile-per-titik.html": "Jasa Jacking Pile Per Titik",
+  "https://www.betonjayareadymix.com/2019/08/jasa-jacking-pile-murah.html": "Jasa Jacking Pile Murah"
+
 };
 /*
 // ═════════════════════════════════════════════════════════════════════
@@ -535,6 +549,8 @@ const urlMappingJasaPondasiSumuranFromMoneyMaster1MoneyChild = {
         urlMappingJasaPemancanganTiangPancangBetonFromVariantToSubVariant,
       
         urlMappingJasaJackingPileFromMoneyPageToMoneyChild,
+      urlMappingJasaJackingPileFromMoneyPageToVariant,
+      
         urlMappingJasaJackingPileFromMoneyPageToVariant,
         urlMappingJasaTiangPancangFromMoneyMasterMoneyChild,
         urlMappingHargaJasaTiangPancangFromMoneyPageMoneyChild,
