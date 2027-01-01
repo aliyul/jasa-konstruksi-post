@@ -289,8 +289,16 @@ const urlMappingJasaJackingPileFromMoneyPageToMoneyChild = {
   "https://www.betonjayareadymix.com/2019/08/jasa-jacking-pile-depok.html": "Jasa Jacking Pile Depok",
   "https://www.betonjayareadymix.com/2019/08/jasa-jacking-pile-tangerang.html": "Jasa Jacking Pile Tangerang",
   "https://www.betonjayareadymix.com/2019/08/jasa-jacking-pile-bekasi.html": "Jasa Jacking Pile Bekasi",
-  "https://www.betonjayareadymix.com/2019/08/jasa-jacking-pile-karawang.html": "Jasa Jacking Pile Karawang"
+  "https://www.betonjayareadymix.com/2019/08/jasa-jacking-pile-karawang.html": "Jasa Jacking Pile Karawang",
+
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-jacking-pile-jakarta.html": "Harga Jasa Jacking Pile Jakarta",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-jacking-pile-bogor.html": "Harga Jasa Jacking Pile Bogor",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-jacking-pile-depok.html": "Harga Jasa Jacking Pile Depok",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-jacking-pile-tangerang.html": "Harga Jasa Jacking Pile Tangerang",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-jacking-pile-bekasi.html": "Harga Jasa Jacking Pile Bekasi",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-jacking-pile-karawang.html": "Harga Jasa Jacking Pile Karawang"
 };
+
 // ═════════════════════════════════════════════════════════════════════
 // 📂 PARENT: jasa-jacking-pile (Money-Page) 
 // ➔ CHILD: Variant (Aplikasi Khusus)
