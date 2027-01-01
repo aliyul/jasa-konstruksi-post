@@ -549,8 +549,6 @@ const urlMappingJasaPondasiSumuranFromMoneyMaster1MoneyChild = {
         urlMappingJasaPemancanganTiangPancangBetonFromVariantToSubVariant,
       
         urlMappingJasaJackingPileFromMoneyPageToMoneyChild,
-      urlMappingJasaJackingPileFromMoneyPageToVariant,
-      
         urlMappingJasaJackingPileFromMoneyPageToVariant,
         urlMappingJasaTiangPancangFromMoneyMasterMoneyChild,
         urlMappingHargaJasaTiangPancangFromMoneyPageMoneyChild,
