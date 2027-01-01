@@ -79,8 +79,10 @@ const urlMappingJasaTiangPancangFromMoneyMasterMoneyPage = {
  "https://www.betonjayareadymix.com/p/harga-jasa-pancang-spun-pile.html": "Harga Jasa Pancang Spun Pile",
   "https://www.betonjayareadymix.com/p/jasa-pancang-mini-pile.html": "Jasa Pancang Mini Pile",
   "https://www.betonjayareadymix.com/p/harga-jasa-pancang-mini-pile.html": "Harga Jasa Pancang Mini Pile",
- "https://www.betonjayareadymix.com/p/jasa-jacking-pile.html": "Jasa Jacking Pile",
- "https://www.betonjayareadymix.com/p/harga-jasa-jacking-pile.html": "Harga Jasa Jacking Pile"
+ //KONTEN GABUNG MP JASA JACKING PILE
+ "https://www.betonjayareadymix.com/p/jasa-jacking-pile.html": "Jasa Jacking Pile"
+ //ini di hapus sengaja mau buat konten gabun buat MP
+// "https://www.betonjayareadymix.com/p/harga-jasa-jacking-pile.html": "Harga Jasa Jacking Pile"
 	
 };
 // ═════════════════════════════════════════════════════════════════════
