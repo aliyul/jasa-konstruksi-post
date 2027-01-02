@@ -95,14 +95,14 @@ const urlMappingJasaPondasiFromMoneyMasterMoneyChild = {
 "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-surabaya.html": "Jasa Pondasi Surabaya"
 }
 const urlMappingHargaJasaPondasiFromMoneyPageMoneyChild = {
-  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-jakarta.html": "Harga Jasa Pondasi Tapak Jakarta",
-  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-bogor.html": "Harga Jasa Pondasi Tapak Bogor",
-  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-depok.html": "Harga Jasa Pondasi Tapak Depok",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-jakarta.html": "Harga Jasa Pondasi Jakarta",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-bogor.html": "Harga Jasa Pondasi Bogor",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-depok.html": "Harga Jasa Pondasi Depok",
   // ✅ FIX: URL typo "Tangerang" → "tangerang" (lowercase)
-  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tangerang.html": "Harga Jasa Pondasi Tapak Tangerang",
-  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-bekasi.html": "Harga Jasa Pondasi Tapak Bekasi",
-  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-karawang.html": "Harga Jasa Pondasi Tapak Karawang",
-  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-surabaya.html": "Harga Jasa Pondasi Tapak Surabaya"
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tangerang.html": "Harga Jasa Pondasi Tangerang",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-bekasi.html": "Harga Jasa Pondasi Bekasi",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-karawang.html": "Harga Jasa Pondasi Karawang",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-surabaya.html": "Harga Jasa Pondasi Surabaya"
 };
 
 const urlMappingJasaBoronganPondasiFromMoneyPageMoneyChild = {
@@ -137,10 +137,11 @@ const urlMappingJasaPondasiCakarAyamFromMoneyPageMoneyChild = {
   "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-cakar-ayam-depok.html": "Jasa Pondasi Cakar Ayam Depok",
   "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-cakar-ayam-tangerang.html": "Jasa Pondasi Cakar Ayam Tangerang",
   "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-cakar-ayam-bekasi.html": "Jasa Pondasi Cakar Ayam Bekasi",
-  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-cakar-ayam-karawang.html": "Jasa Pondasi Cakar Ayam Karawang",
-  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-cakar-ayam-cianjur.html": "Jasa Pondasi Cakar Ayam Cianjur",
-  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-cakar-ayam-bandung.html": "Jasa Pondasi Cakar Ayam Bandung",
-  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-cakar-ayam-terdekat.html": "Jasa Pondasi Cakar Ayam Terdekat"
+  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-cakar-ayam-karawang.html": "Jasa Pondasi Cakar Ayam Karawang"
+    
+  //"https://www.betonjayareadymix.com/2019/08/jasa-pondasi-cakar-ayam-cianjur.html": "Jasa Pondasi Cakar Ayam Cianjur",
+ // "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-cakar-ayam-bandung.html": "Jasa Pondasi Cakar Ayam Bandung"
+//  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-cakar-ayam-terdekat.html": "Jasa Pondasi Cakar Ayam Terdekat"
 };
 
 // ═════════════════════════════════════════════════════════════════════
