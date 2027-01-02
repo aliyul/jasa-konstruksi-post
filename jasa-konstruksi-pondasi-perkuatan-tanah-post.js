@@ -94,6 +94,16 @@ const urlMappingJasaPondasiFromMoneyMasterMoneyChild = {
 "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-karawang.html": "Jasa Pondasi Karawang",
 "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-surabaya.html": "Jasa Pondasi Surabaya"
 }
+const urlMappingHargaJasaPondasiFromMoneyPageMoneyChild = {
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-jakarta.html": "Harga Jasa Pondasi Tapak Jakarta",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-bogor.html": "Harga Jasa Pondasi Tapak Bogor",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-depok.html": "Harga Jasa Pondasi Tapak Depok",
+  // ✅ FIX: URL typo "Tangerang" → "tangerang" (lowercase)
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tangerang.html": "Harga Jasa Pondasi Tapak Tangerang",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-bekasi.html": "Harga Jasa Pondasi Tapak Bekasi",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-karawang.html": "Harga Jasa Pondasi Tapak Karawang",
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-cianjur.html": "Harga Jasa Pondasi Tapak Surabaya"
+};
 
 const urlMappingJasaBoronganPondasiFromMoneyPageMoneyChild = {
   "https://www.betonjayareadymix.com/2019/08/jasa-borongan-pondasi-terdekat.html": "Jasa Borongan Pondasi Terdekat",
@@ -131,19 +141,6 @@ const urlMappingJasaPondasiCakarAyamFromMoneyPageMoneyChild = {
   "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-cakar-ayam-cianjur.html": "Jasa Pondasi Cakar Ayam Cianjur",
   "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-cakar-ayam-bandung.html": "Jasa Pondasi Cakar Ayam Bandung",
   "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-cakar-ayam-terdekat.html": "Jasa Pondasi Cakar Ayam Terdekat"
-};
-
-const urlMappingJasaPondasiTapakFromMoneyPageMoneyChild = {
-  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tapak-jakarta.html": "Jasa Pondasi Tapak Jakarta",
-  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tapak-bogor.html": "Jasa Pondasi Tapak Bogor",
-  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tapak-depok.html": "Jasa Pondasi Tapak Depok",
-  // ✅ FIX: URL typo "Tangerang" → "tangerang" (lowercase)
-  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tapak-tangerang.html": "Jasa Pondasi Tapak Tangerang",
-  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tapak-bekasi.html": "Jasa Pondasi Tapak Bekasi",
-  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tapak-karawang.html": "Jasa Pondasi Tapak Karawang",
-  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tapak-cianjur.html": "Jasa Pondasi Tapak Cianjur",
-  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tapak-bandung.html": "Jasa Pondasi Tapak Bandung",
-  "https://www.betonjayareadymix.com/2019/08/jasa-pondasi-tapak-terdekat.html": "Jasa Pondasi Tapak Terdekat"
 };
 
 // ═════════════════════════════════════════════════════════════════════
@@ -534,7 +531,7 @@ const urlMappingJasaPondasiSumuranFromMoneyMaster1MoneyChild = {
         urlMappingJasaPondasiFromMoneyMasterMoneyChild,
         urlMappingJasaBoronganPondasiFromMoneyPageMoneyChild,
         urlMappingJasaPondasiCakarAyamFromMoneyPageMoneyChild,
-        urlMappingJasaPondasiTapakFromMoneyPageMoneyChild,
+        urlMappingHargaJasaPondasiFromMoneyPageMoneyChild,
         urlMappingJasaTiangPancangFromMoneyMasterSub2,
 
         urlMappingJasaPancangSpunPileFromMoneyPageToVariant,
@@ -671,21 +668,17 @@ function initJasaPondasiPerkuatanTanah() {
             'JASA_KONSTRUKSI'
         );
     }
-    
-    // ═══════════════════════════════════════════════════════
-    // [BLOK 3] JASA PONDASI TAPAK
-    // ═══════════════════════════════════════════════════════
-    
-    if (urlMappingJasaPondasiTapakFromMoneyPageMoneyChild[cleanUrlJasaPondasiPerkuatanTanahKonsPost]) {
+
+    if (urlMappingHargaJasaPondasiFromMoneyPageMoneyChild[cleanUrlJasaPondasiPerkuatanTanahKonsPost]) {
         generateBreadcrumbShared(
-            urlMappingJasaPondasiTapakFromMoneyPageMoneyChild,
+            urlMappingHargaJasaPondasiFromMoneyPageMoneyChild,
             cleanUrlJasaPondasiPerkuatanTanahKonsPost,
             [
                 { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
                 { name: 'Daftar Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pondasi.html' },
                 { name: 'Perbandingan Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pondasi.html' },
                 { name: 'Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/jasa-pondasi.html' },
-                { name: 'Jasa Pondasi Tapak', url: 'https://www.betonjayareadymix.com/p/jasa-pondasi-tapak.html' }
+                { name: 'Harga Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/harga-jasa-pondasi.html' }
             ],
             'JASA_KONSTRUKSI'
         );
