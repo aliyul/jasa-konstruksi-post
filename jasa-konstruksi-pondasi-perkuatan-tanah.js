@@ -29,10 +29,12 @@ const urlMappingJasaFireproofingFromMoneyMasterToMoneyPage = {
 // ✅ Gunakan: VARIANT (Komersial 80%) UNTUK SPESIFIKASI TEKNIS YANG SANGAT DETAIL
 const urlMappingJasaPondasiFromMoneyMasterMoneyPage = {
   "https://www.betonjayareadymix.com/p/harga-jasa-pondasi.html": "Harga Jasa Pondasi",
+  //JASA PONDASI CAKAR AYAM KONTEN GABUNG
   "https://www.betonjayareadymix.com/p/jasa-pondasi-cakar-ayam.html": "Jasa Pondasi Cakar Ayam",
-  "https://www.betonjayareadymix.com/p/harga-jasa-pondasi-cakar-ayam.html": "Harga Jasa Pondasi Cakar Ayam",
+  //"https://www.betonjayareadymix.com/p/harga-jasa-pondasi-cakar-ayam.html": "Harga Jasa Pondasi Cakar Ayam",
+  //JASA SHEET PILE KNTEN GABUNG
   "https://www.betonjayareadymix.com/p/jasa-sheet-pile.html": "Jasa Sheet Pile",
-  "https://www.betonjayareadymix.com/p/harga-jasa-sheet-pile.html": "Harga Jasa Sheet Pile",
+  //"https://www.betonjayareadymix.com/p/harga-jasa-sheet-pile.html": "Harga Jasa Sheet Pile",
    // ─── Modifier Komersial (Konsolidasi) ───
   "https://www.betonjayareadymix.com/p/jasa-borongan-pondasi.html": "Jasa Borongan Pondasi", 
   "https://www.betonjayareadymix.com/p/jasa-persiapan-pondasi.html": "Jasa Persiapan Pondasi"
