@@ -120,7 +120,7 @@ const urlMappingJasaTiangPancangFromMoneyMasterToVariant = {
 // 📂 PARENT: jasa-sheet-pile (Money-Master) 
 // ➔ CHILD: Money-Page (7)
 // ═════════════════════════════════════════════════════════════════════
-const urlMappingJasaSheetPileFromMoneyMasterToMoneyPage = {
+const urlMappingJasaSheetPileFromMoneyPageToVariant = {
   // Berdasarkan Material
   "https://www.betonjayareadymix.com/p/jasa-pemasangan-sheet-pile-baja.html": "Jasa Pemasangan Sheet Pile Baja",
   "https://www.betonjayareadymix.com/p/jasa-pemasangan-sheet-pile-beton.html": "Jasa Pemasangan Sheet Pile Beton",
@@ -151,10 +151,10 @@ const urlMappingJasaPondasiCakarAyamFromMoneyPageVariant = {
   "https://www.betonjayareadymix.com/p/jasa-pondasi-cakar-ayam-per-meter.html": "Jasa Pondasi Cakar Ayam Per Meter",
   
   // ─── Tambahkan variant lain jika ada di masa depan, misal: ───
-  // "https://www.betonjayareadymix.com/p/jasa-pondasi-cakar-ayam-murah.html": "Jasa Pondasi Cakar Ayam Murah",
-  // "https://www.betonjayareadymix.com/p/jasa-pondasi-cakar-ayam-rumah-tinggal.html": "Jasa Pondasi Cakar Ayam Rumah Tinggal"
+  "https://www.betonjayareadymix.com/p/jasa-pondasi-cakar-ayam-murah.html": "Jasa Pondasi Cakar Ayam Murah",
+  "https://www.betonjayareadymix.com/p/jasa-pondasi-cakar-ayam-rumah-tinggal.html": "Jasa Pondasi Cakar Ayam Rumah Tinggal"
 };
-const urlMappingJasaPersiapanPondasiFromMoneyMasterMoneyPage = {
+const urlMappingJasaPersiapanPondasiFromMoneyPageVariant = {
 	  // ─── Pemadatan & Uji Tanah (Konsolidasi) ───
   "https://www.betonjayareadymix.com/p/jasa-pemadatan-pondasi.html": "Jasa Pemadatan Pondasi", // ✅ Pertahankan yang ini
   "https://www.betonjayareadymix.com/p/jasa-uji-kepadatan-tanah-pondasi.html": "Jasa Uji Kepadatan Tanah Pondasi",
@@ -296,7 +296,7 @@ const urlMappingPondasiVariantFromMoneyPageVariant = {
 		
 		urlMappingJasaSheetPileFromMoneyMasterToMoneyPage,
 		
-        urlMappingJasaPersiapanPondasiFromMoneyMasterMoneyPage,
+        urlMappingJasaPersiapanPondasiFromMoneyPageVariant,
         urlMappingJasaPerkuatanTanahFromMoneyMasterMoneyPage,
         urlMappingPerkuatanTanahLongsorFromMoneyPageMoneyPage1,
         urlMappingJasaPerkuatanTanahFromMoneyMasterMoneyMaster1,
@@ -554,15 +554,15 @@ function initJasaPondasiPerkuatanTanah() {
     // [BLOK 18] JASA PERSIAPAN PONDASI
     // ═══════════════════════════════════════════════════════
 	
-    if (urlMappingJasaPersiapanPondasiFromMoneyMasterMoneyPage[cleanUrlJasaPondasiPerkuatanTanahKons]) {
+    if (urlMappingJasaPersiapanPondasiFromMoneyPageVariant[cleanUrlJasaPondasiPerkuatanTanahKons]) {
         generateBreadcrumbShared(
-            urlMappingJasaPersiapanPondasiFromMoneyMasterMoneyPage,
+            urlMappingJasaPersiapanPondasiFromMoneyPageVariant,
             cleanUrlJasaPondasiPerkuatanTanahKons,
             [
                 { name: 'Jasa Konstruksi', url: 'https://www.betonjayareadymix.com/p/jasa-konstruksi.html' },
                 { name: 'Daftar Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/daftar-jasa-pondasi.html' },
                 { name: 'Perbandingan Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/perbandingan-jasa-pondasi.html' },
-                //{ name: 'Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/jasa-pondasi.html' },
+                { name: 'Jasa Pondasi', url: 'https://www.betonjayareadymix.com/p/jasa-pondasi.html' },
                 { name: 'Jasa Persiapan Pondasi', url: 'https://www.betonjayareadymix.com/p/jasa-persiapan-pondasi.html' }
             ],
             'JASA_KONSTRUKSI'
