@@ -102,7 +102,7 @@ const urlMappingHargaJasaPondasiFromMoneyPageMoneyChild = {
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-tangerang.html": "Harga Jasa Pondasi Tapak Tangerang",
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-bekasi.html": "Harga Jasa Pondasi Tapak Bekasi",
   "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-karawang.html": "Harga Jasa Pondasi Tapak Karawang",
-  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-cianjur.html": "Harga Jasa Pondasi Tapak Surabaya"
+  "https://www.betonjayareadymix.com/2019/08/harga-jasa-pondasi-surabaya.html": "Harga Jasa Pondasi Tapak Surabaya"
 };
 
 const urlMappingJasaBoronganPondasiFromMoneyPageMoneyChild = {
